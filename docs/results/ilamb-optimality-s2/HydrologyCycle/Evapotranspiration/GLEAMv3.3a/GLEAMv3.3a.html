@@ -168,6 +168,8 @@
           document.getElementById("base_N_legend").style.display = 'none';
           document.getElementById("combo_legend").style.display = 'none';
           document.getElementById("combo_N_legend").style.display = 'none';
+          document.getElementById("combo_N_phi0082_legend").style.display = 'none';
+          document.getElementById("combo_N_phi0125_legend").style.display = 'none';
           document.getElementById("combo_phi0082_legend").style.display = 'none';
           document.getElementById("combo_phi0125_legend").style.display = 'none';
         }else{
@@ -176,6 +178,8 @@
           document.getElementById("base_N_legend").style.display = 'inline';
           document.getElementById("combo_legend").style.display = 'inline';
           document.getElementById("combo_N_legend").style.display = 'inline';
+          document.getElementById("combo_N_phi0082_legend").style.display = 'inline';
+          document.getElementById("combo_N_phi0125_legend").style.display = 'inline';
           document.getElementById("combo_phi0082_legend").style.display = 'inline';
           document.getElementById("combo_phi0125_legend").style.display = 'inline';
         }
@@ -189,6 +193,10 @@
         document.getElementById('combo_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_N').src = 'combo_N_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('combo_N_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0082').src = 'combo_N_phi0082_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0082_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0125').src = 'combo_N_phi0125_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0125_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_phi0082').src = 'combo_phi0082_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_phi0125').src = 'combo_phi0125_' + RNAME + '_' + PNAME + '.png';
@@ -267,6 +275,8 @@
         <option value='base_N'>base_N</option>
         <option value='combo'>combo</option>
         <option value='combo_N'>combo_N</option>
+        <option value='combo_N_phi0082'>combo_N_phi0082</option>
+        <option value='combo_N_phi0125'>combo_N_phi0125</option>
         <option value='combo_phi0082'>combo_phi0082</option>
         <option value='combo_phi0125'>combo_phi0125</option>
       </select>
@@ -389,6 +399,44 @@
                <td onclick="highlightRowMeanState(this)">0.789</td>
                <td onclick="highlightRowMeanState(this)">0.922</td>
                <td onclick="highlightRowMeanState(this)">0.725</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">combo_N_phi0082</td>
+               <td onclick="highlightRowMeanState(this)"><a href="GLEAMv3.3a_combo_N_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.25</td>
+               <td onclick="highlightRowMeanState(this)">1.25</td>
+               <td onclick="highlightRowMeanState(this)">1.45</td>
+               <td onclick="highlightRowMeanState(this)">1.38</td>
+               <td onclick="highlightRowMeanState(this)">0.648</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">-0.203</td>
+               <td onclick="highlightRowMeanState(this)">0.430</td>
+               <td onclick="highlightRowMeanState(this)">0.984</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.607</td>
+               <td onclick="highlightRowMeanState(this)">0.658</td>
+               <td onclick="highlightRowMeanState(this)">0.792</td>
+               <td onclick="highlightRowMeanState(this)">0.944</td>
+               <td onclick="highlightRowMeanState(this)">0.732</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">combo_N_phi0125</td>
+               <td onclick="highlightRowMeanState(this)"><a href="GLEAMv3.3a_combo_N_phi0125.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.29</td>
+               <td onclick="highlightRowMeanState(this)">1.29</td>
+               <td onclick="highlightRowMeanState(this)">1.45</td>
+               <td onclick="highlightRowMeanState(this)">1.44</td>
+               <td onclick="highlightRowMeanState(this)">0.648</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">-0.158</td>
+               <td onclick="highlightRowMeanState(this)">0.414</td>
+               <td onclick="highlightRowMeanState(this)">0.996</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.633</td>
+               <td onclick="highlightRowMeanState(this)">0.643</td>
+               <td onclick="highlightRowMeanState(this)">0.793</td>
+               <td onclick="highlightRowMeanState(this)">0.960</td>
+               <td onclick="highlightRowMeanState(this)">0.735</td>
              </tr>
              <tr>
                <td onclick="highlightRowMeanState(this)" class="row-header">combo_phi0082</td>
@@ -608,6 +656,20 @@
           <center>combo_N</center>
           <img src="" id="combo_N" alt="Data not available" ></img>
           <center><img src="legend_combo_N.png" id="combo_N_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="combo_N_phi0082_div">
+          <div class="child">
+          <center>combo_N_phi0082</center>
+          <img src="" id="combo_N_phi0082" alt="Data not available" ></img>
+          <center><img src="legend_combo_N_phi0082.png" id="combo_N_phi0082_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="combo_N_phi0125_div">
+          <div class="child">
+          <center>combo_N_phi0125</center>
+          <img src="" id="combo_N_phi0125" alt="Data not available" ></img>
+          <center><img src="legend_combo_N_phi0125.png" id="combo_N_phi0125_legend"  alt="Data not available" ></img></center>
           </div>
         </div>
         <div class="container" id="combo_phi0082_div">

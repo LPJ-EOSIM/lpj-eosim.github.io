@@ -280,6 +280,8 @@
           document.getElementById("base_N_legend").style.display = 'none';
           document.getElementById("combo_legend").style.display = 'none';
           document.getElementById("combo_N_legend").style.display = 'none';
+          document.getElementById("combo_N_phi0082_legend").style.display = 'none';
+          document.getElementById("combo_N_phi0125_legend").style.display = 'none';
           document.getElementById("combo_phi0082_legend").style.display = 'none';
           document.getElementById("combo_phi0125_legend").style.display = 'none';
         }else{
@@ -288,6 +290,8 @@
           document.getElementById("base_N_legend").style.display = 'inline';
           document.getElementById("combo_legend").style.display = 'inline';
           document.getElementById("combo_N_legend").style.display = 'inline';
+          document.getElementById("combo_N_phi0082_legend").style.display = 'inline';
+          document.getElementById("combo_N_phi0125_legend").style.display = 'inline';
           document.getElementById("combo_phi0082_legend").style.display = 'inline';
           document.getElementById("combo_phi0125_legend").style.display = 'inline';
         }
@@ -301,6 +305,10 @@
         document.getElementById('combo_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_N').src = 'combo_N_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('combo_N_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0082').src = 'combo_N_phi0082_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0082_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0125').src = 'combo_N_phi0125_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('combo_N_phi0125_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_phi0082').src = 'combo_phi0082_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('combo_phi0125').src = 'combo_phi0125_' + RNAME + '_' + PNAME + '.png';
@@ -380,6 +388,8 @@
         <option value='base_N'>base_N</option>
         <option value='combo'>combo</option>
         <option value='combo_N'>combo_N</option>
+        <option value='combo_N_phi0082'>combo_N_phi0082</option>
+        <option value='combo_N_phi0125'>combo_N_phi0125</option>
         <option value='combo_phi0082'>combo_phi0082</option>
         <option value='combo_phi0125'>combo_phi0125</option>
       </select>
@@ -502,6 +512,44 @@
                <td onclick="highlightRowMeanState(this)">0.790</td>
                <td onclick="highlightRowMeanState(this)">0.906</td>
                <td onclick="highlightRowMeanState(this)">0.654</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">combo_N_phi0082</td>
+               <td onclick="highlightRowMeanState(this)"><a href="FLUXCOM_combo_N_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">133.</td>
+               <td onclick="highlightRowMeanState(this)">133.</td>
+               <td onclick="highlightRowMeanState(this)">114.</td>
+               <td onclick="highlightRowMeanState(this)">0.280</td>
+               <td onclick="highlightRowMeanState(this)"></td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.434</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">1.16</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.560</td>
+               <td onclick="highlightRowMeanState(this)">0.526</td>
+               <td onclick="highlightRowMeanState(this)">0.823</td>
+               <td onclick="highlightRowMeanState(this)">0.977</td>
+               <td onclick="highlightRowMeanState(this)">0.682</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">combo_N_phi0125</td>
+               <td onclick="highlightRowMeanState(this)"><a href="FLUXCOM_combo_N_phi0125.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">175.</td>
+               <td onclick="highlightRowMeanState(this)">174.</td>
+               <td onclick="highlightRowMeanState(this)">114.</td>
+               <td onclick="highlightRowMeanState(this)">0.349</td>
+               <td onclick="highlightRowMeanState(this)"></td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.39</td>
+               <td onclick="highlightRowMeanState(this)">2.09</td>
+               <td onclick="highlightRowMeanState(this)">1.11</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.339</td>
+               <td onclick="highlightRowMeanState(this)">0.423</td>
+               <td onclick="highlightRowMeanState(this)">0.848</td>
+               <td onclick="highlightRowMeanState(this)">0.849</td>
+               <td onclick="highlightRowMeanState(this)">0.577</td>
              </tr>
              <tr>
                <td onclick="highlightRowMeanState(this)" class="row-header">combo_phi0082</td>
@@ -682,6 +730,8 @@
         <option value='base_N' selected="selected">base_N</option>
         <option value='combo'>combo</option>
         <option value='combo_N'>combo_N</option>
+        <option value='combo_N_phi0082'>combo_N_phi0082</option>
+        <option value='combo_N_phi0125'>combo_N_phi0125</option>
         <option value='combo_phi0082'>combo_phi0082</option>
         <option value='combo_phi0125'>combo_phi0125</option>
       </select>
@@ -702,50 +752,66 @@
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">base</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_base.nc" download>[-]</a></td>
-               <td onclick="highlightRowRelationships(this)">0.409</td>
+               <td onclick="highlightRowRelationships(this)">0.408</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.659</td>
-               <td onclick="highlightRowRelationships(this)">0.659</td>
+               <td onclick="highlightRowRelationships(this)">0.670</td>
+               <td onclick="highlightRowRelationships(this)">0.670</td>
              </tr>
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">base_N</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_base_N.nc" download>[-]</a></td>
-               <td onclick="highlightRowRelationships(this)">0.471</td>
+               <td onclick="highlightRowRelationships(this)">0.467</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.722</td>
-               <td onclick="highlightRowRelationships(this)">0.722</td>
+               <td onclick="highlightRowRelationships(this)">0.731</td>
+               <td onclick="highlightRowRelationships(this)">0.731</td>
              </tr>
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">combo</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo.nc" download>[-]</a></td>
-               <td onclick="highlightRowRelationships(this)">0.515</td>
+               <td onclick="highlightRowRelationships(this)">0.514</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.787</td>
-               <td onclick="highlightRowRelationships(this)">0.787</td>
+               <td onclick="highlightRowRelationships(this)">0.782</td>
+               <td onclick="highlightRowRelationships(this)">0.782</td>
              </tr>
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">combo_N</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo_N.nc" download>[-]</a></td>
                <td onclick="highlightRowRelationships(this)">0.567</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.844</td>
-               <td onclick="highlightRowRelationships(this)">0.844</td>
+               <td onclick="highlightRowRelationships(this)">0.841</td>
+               <td onclick="highlightRowRelationships(this)">0.841</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">combo_N_phi0082</td>
+               <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo_N_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)">0.506</td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)">0.674</td>
+               <td onclick="highlightRowRelationships(this)">0.674</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">combo_N_phi0125</td>
+               <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo_N_phi0125.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)">0.472</td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)">0.430</td>
+               <td onclick="highlightRowRelationships(this)">0.430</td>
              </tr>
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">combo_phi0082</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo_phi0082.nc" download>[-]</a></td>
-               <td onclick="highlightRowRelationships(this)">0.434</td>
+               <td onclick="highlightRowRelationships(this)">0.436</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.614</td>
-               <td onclick="highlightRowRelationships(this)">0.614</td>
+               <td onclick="highlightRowRelationships(this)">0.611</td>
+               <td onclick="highlightRowRelationships(this)">0.611</td>
              </tr>
              <tr>
                <td onclick="highlightRowRelationships(this)" class="row-header">combo_phi0125</td>
                <td onclick="highlightRowRelationships(this)"><a href="FLUXCOM_combo_phi0125.nc" download>[-]</a></td>
-               <td onclick="highlightRowRelationships(this)">0.456</td>
+               <td onclick="highlightRowRelationships(this)">0.453</td>
                <td onclick="highlightRowRelationships(this)" class="divider"></td>
-               <td onclick="highlightRowRelationships(this)">0.333</td>
-               <td onclick="highlightRowRelationships(this)">0.333</td>
+               <td onclick="highlightRowRelationships(this)">0.331</td>
+               <td onclick="highlightRowRelationships(this)">0.331</td>
              </tr>
           </tbody>
         </table>
@@ -831,6 +897,20 @@
           <center>combo_N</center>
           <img src="" id="combo_N" alt="Data not available" ></img>
           <center><img src="legend_combo_N.png" id="combo_N_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="combo_N_phi0082_div">
+          <div class="child">
+          <center>combo_N_phi0082</center>
+          <img src="" id="combo_N_phi0082" alt="Data not available" ></img>
+          <center><img src="legend_combo_N_phi0082.png" id="combo_N_phi0082_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="combo_N_phi0125_div">
+          <div class="child">
+          <center>combo_N_phi0125</center>
+          <img src="" id="combo_N_phi0125" alt="Data not available" ></img>
+          <center><img src="legend_combo_N_phi0125.png" id="combo_N_phi0125_legend"  alt="Data not available" ></img></center>
           </div>
         </div>
         <div class="container" id="combo_phi0082_div">
