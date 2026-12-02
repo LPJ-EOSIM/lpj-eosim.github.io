@@ -1,0 +1,254 @@
+[INFO][0][<module>] Linux hgcpu6-5 4.18.0-553.8.1.el8_10.x86_64 #1 SMP Tue Jul 2 17:10:26 UTC 2024 x86_64 x86_64
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB (2.7.3)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/numpy (2.4.6)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/matplotlib (3.10.9)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/netCDF4 (1.7.4)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/cf_units (3.3.1)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/sympy (1.14.0)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/mpi4py (4.1.2)
+[INFO][0][<module>] 2026-12-02 20:12:01.219800
+[INFO][4][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXNET2015][S3N_base] Success
+[INFO][4][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXNET2015][S3N_combo] Success
+[INFO][4][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXNET2015][S3N_combo_phi0082] Success
+[INFO][5][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][5][confront][SoilCarbon/NCSCDV22][S3N_base] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][S3N_base] Success
+[INFO][5][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][5][confront][SoilCarbon/NCSCDV22][S3N_combo] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][S3N_combo] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/XuSaatchi][S3N_base] Success
+[INFO][5][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][5][confront][SoilCarbon/NCSCDV22][S3N_combo_phi0082] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][S3N_base] Success
+[INFO][2][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/WECANN][S3N_base] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/XuSaatchi][S3N_combo] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][S3N_combo] Success
+[INFO][6][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][S3N_combo_phi0082] Success
+[INFO][0][MakeComparable][Biomass/ESACCI][S3N_base] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][6][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][6][confront][Evapotranspiration/MOD16A2][S3N_base] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/XuSaatchi][S3N_combo_phi0082] Success
+[INFO][1][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXNET2015][S3N_base] Success
+[INFO][1][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXNET2015][S3N_combo] Success
+[INFO][1][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXNET2015][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/ESACCI][S3N_base] Success
+[INFO][0][MakeComparable][Biomass/ESACCI][S3N_combo] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][2][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/WECANN][S3N_combo] Success
+[INFO][4][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXCOM][S3N_base] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/ESACCI][S3N_combo] Success
+[INFO][0][MakeComparable][Biomass/ESACCI][S3N_combo_phi0082] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/ESACCI][S3N_combo_phi0082] Success
+[INFO][6][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/LORA][S3N_base] Success
+[INFO][2][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][6][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/WECANN][S3N_combo_phi0082] Success
+[INFO][6][confront][Evapotranspiration/MOD16A2][S3N_combo] Success
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/GLEAMv3.3a][S3N_base] Success
+[INFO][1][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXCOM][S3N_base] Success
+[INFO][4][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXCOM][S3N_combo] Success
+[INFO][6][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][6][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][6][confront][Evapotranspiration/MOD16A2][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/AVH15C1][S3N_base] Success
+[INFO][1][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXCOM][S3N_combo] Success
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/LORA][S3N_combo] Success
+[INFO][4][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][4][confront][EcosystemRespiration/FLUXCOM][S3N_combo_phi0082] Success
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/GLEAMv3.3a][S3N_combo] Success
+[INFO][4][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][4][confront][SoilCarbon/HWSD][S3N_base] Success
+[INFO][6][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][4][confront][SoilCarbon/HWSD][S3N_combo] Success
+[INFO][6][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][6][confront][BurnedArea/GFED4.1S][S3N_base] Success
+[INFO][4][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][4][confront][SoilCarbon/HWSD][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/AVH15C1][S3N_combo] Success
+[INFO][1][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][1][confront][GrossPrimaryProductivity/FLUXCOM][S3N_combo_phi0082] Success
+[INFO][6][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][6][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][6][confront][BurnedArea/GFED4.1S][S3N_combo] Success
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/GLEAMv3.3a][S3N_combo_phi0082] Success
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/LORA][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/AVH15C1][S3N_combo_phi0082] Success
+[INFO][6][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][6][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][6][confront][BurnedArea/GFED4.1S][S3N_combo_phi0082] Success
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/CLASS][S3N_base] Success
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/MODIS][S3N_base] Success
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/MODIS][S3N_base] Success
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/CLASS][S3N_combo] Success
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/MODIS][S3N_combo] Success
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/MODIS][S3N_combo] Success
+[INFO][7][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][7][confront][Runoff/CLASS][S3N_combo_phi0082] Success
+[INFO][2][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][2][confront][LeafAreaIndex/MODIS][S3N_combo_phi0082] Success
+[INFO][5][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][5][confront][Evapotranspiration/MODIS][S3N_combo_phi0082] Success
+[INFO][7][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][7][confront][SurfaceAirTemperature/CRU4.02][S3N_base] Success
+[INFO][7][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][7][confront][SurfaceAirTemperature/CRU4.02][S3N_combo] Success
+[INFO][7][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][7][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][7][confront][SurfaceAirTemperature/CRU4.02][S3N_combo_phi0082] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][S3N_base] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][S3N_combo] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][S3N_combo_phi0082] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][S3N_base] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][S3N_combo] Success
+[INFO][3][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][S3N_combo_phi0082] Success
+[INFO][5][modelPlots][SoilCarbon/NCSCDV22][S3N_base] Success
+[INFO][0][modelPlots][Biomass/Saatchi][S3N_base] Success
+[INFO][5][modelPlots][SoilCarbon/NCSCDV22][S3N_combo] Success
+[INFO][0][modelPlots][Biomass/Saatchi][S3N_combo] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXNET2015][S3N_base] Success
+[INFO][1][modelPlots][Biomass/XuSaatchi][S3N_base] Success
+[INFO][5][modelPlots][SoilCarbon/NCSCDV22][S3N_combo_phi0082] Success
+[INFO][0][modelPlots][Biomass/Saatchi][S3N_combo_phi0082] Success
+[INFO][6][modelPlots][Evapotranspiration/MOD16A2][S3N_base] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/WECANN][S3N_base] Success
+[INFO][7][modelPlots][Runoff/LORA][S3N_base] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXNET2015][S3N_combo] Success
+[INFO][1][modelPlots][Biomass/XuSaatchi][S3N_combo] Success
+[INFO][0][modelPlots][Biomass/Thurner][S3N_base] Success
+[INFO][0][modelPlots][Biomass/Thurner][S3N_combo] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXNET2015][S3N_combo_phi0082] Success
+[INFO][1][modelPlots][Biomass/XuSaatchi][S3N_combo_phi0082] Success
+[INFO][0][modelPlots][Biomass/Thurner][S3N_combo_phi0082] Success
+[INFO][5][modelPlots][Evapotranspiration/GLEAMv3.3a][S3N_base] Success
+[INFO][6][modelPlots][Evapotranspiration/MOD16A2][S3N_combo] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/WECANN][S3N_combo] Success
+[INFO][7][modelPlots][Runoff/LORA][S3N_combo] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXNET2015][S3N_base] Success
+[INFO][0][modelPlots][Biomass/ESACCI][S3N_base] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXCOM][S3N_base] Success
+[INFO][0][modelPlots][Biomass/ESACCI][S3N_combo] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXNET2015][S3N_combo] Success
+[INFO][5][modelPlots][Evapotranspiration/GLEAMv3.3a][S3N_combo] Success
+[INFO][6][modelPlots][Evapotranspiration/MOD16A2][S3N_combo_phi0082] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/WECANN][S3N_combo_phi0082] Success
+[INFO][7][modelPlots][Runoff/LORA][S3N_combo_phi0082] Success
+[INFO][0][modelPlots][Biomass/ESACCI][S3N_combo_phi0082] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXNET2015][S3N_combo_phi0082] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXCOM][S3N_combo] Success
+[INFO][5][modelPlots][Evapotranspiration/GLEAMv3.3a][S3N_combo_phi0082] Success
+[INFO][6][modelPlots][BurnedArea/GFED4.1S][S3N_base] Success
+[INFO][2][modelPlots][LeafAreaIndex/AVH15C1][S3N_base] Success
+[INFO][7][modelPlots][Runoff/CLASS][S3N_base] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXCOM][S3N_base] Success
+[INFO][4][modelPlots][EcosystemRespiration/FLUXCOM][S3N_combo_phi0082] Success
+[INFO][5][modelPlots][Evapotranspiration/MODIS][S3N_base] Success
+[INFO][6][modelPlots][BurnedArea/GFED4.1S][S3N_combo] Success
+[INFO][2][modelPlots][LeafAreaIndex/AVH15C1][S3N_combo] Success
+[INFO][4][modelPlots][SoilCarbon/HWSD][S3N_base] Success
+[INFO][7][modelPlots][Runoff/CLASS][S3N_combo] Success
+[INFO][4][modelPlots][SoilCarbon/HWSD][S3N_combo] Success
+[INFO][4][modelPlots][SoilCarbon/HWSD][S3N_combo_phi0082] Success
+[INFO][5][modelPlots][Evapotranspiration/MODIS][S3N_combo] Success
+[INFO][6][modelPlots][BurnedArea/GFED4.1S][S3N_combo_phi0082] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXCOM][S3N_combo] Success
+[INFO][2][modelPlots][LeafAreaIndex/AVH15C1][S3N_combo_phi0082] Success
+[INFO][6][modelPlots][Runoff/Dai][S3N_base] Success
+[INFO][7][modelPlots][Runoff/CLASS][S3N_combo_phi0082] Success
+[INFO][5][modelPlots][Evapotranspiration/MODIS][S3N_combo_phi0082] Success
+[INFO][2][modelPlots][LeafAreaIndex/MODIS][S3N_base] Success
+[INFO][7][modelPlots][SurfaceAirTemperature/CRU4.02][S3N_base] Success
+[INFO][1][modelPlots][GrossPrimaryProductivity/FLUXCOM][S3N_combo_phi0082] Success
+[INFO][2][modelPlots][LeafAreaIndex/MODIS][S3N_combo] Success
+[INFO][7][modelPlots][SurfaceAirTemperature/CRU4.02][S3N_combo] Success
+[INFO][6][modelPlots][Runoff/Dai][S3N_combo] Success
+[INFO][7][modelPlots][SurfaceAirTemperature/CRU4.02][S3N_combo_phi0082] Success
+[INFO][2][modelPlots][LeafAreaIndex/MODIS][S3N_combo_phi0082] Success
+[INFO][6][modelPlots][Runoff/Dai][S3N_combo_phi0082] Success
+[INFO][5][<module>][process time] 288.8 s
+[INFO][3][<module>][process time] 221.5 s
+[INFO][6][<module>][process time] 366.0 s
+[INFO][7][<module>][process time] 399.6 s
+[INFO][1][<module>][process time] 189.3 s
+[INFO][0][<module>][process time] 75.2 s
+[INFO][2][<module>][process time] 289.1 s
+[INFO][0][<module>][total time] 505.9 s
+[INFO][4][<module>][process time] 158.0 s
+[INFO][0][<module>][process balance] 5.32
+[INFO][0][<module>][parallel efficiency] 49%

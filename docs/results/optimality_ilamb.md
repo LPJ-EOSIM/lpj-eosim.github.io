@@ -63,7 +63,7 @@ Scores run 0–1, where 1 is perfect agreement. Global region only.
 - **Tropical GPP is now too low** (about 20% under FLUXCOM): the ceiling cuts tropical tree cover from 0.95 to about 0.85.
 - **One quantum yield for all plants** gives the best GPP pattern but too much GPP: about 40% too much without nitrogen, still 23% with it (140 against 114 PgC/yr). That costs it on GPP, respiration and carbon balance, though it scores best on biomass.
 
-These are all S2 runs (land use fixed at 1700). S3 versions with transient land use are running.
+These are all S2 runs (land use fixed at 1700). [S3 versions with transient land use are here](optimality_ilamb_s3.md).
 
 ## Next
 
