@@ -2,7 +2,7 @@
 
 Turning on transient land use raises the ILAMB mean of every run (no optimality changes 0.596 → **0.636**, + optimality 0.622 → **0.643**, + one quantum yield 0.607 → **0.635**). Almost all of the rise comes from one variable, net ecosystem carbon balance. On the other nine variables the optimality changes help by the same amount with land use as without it (+0.022 against +0.024).
 
-[**Open the full ILAMB site →**](ilamb-optimality-s3/index.html)
+[**Open the full ILAMB site →**](ilamb-optimality-s3/index.html) (all six runs: fixed land use as `S2N_*`, transient as `S3N_*`)
 · [**Dashboard with absolute scores →**](ilamb-optimality-s3/dashboard.html)
 
 ## What was done
@@ -22,7 +22,7 @@ All versions are global, with nitrogen and the climate-effect fixes, using CRU T
 | **+ optimality** (`combo`) | all three | LPJ's | **0.622** | **0.643** |
 | + optimality, one quantum yield (`combo_phi0082`) | all three | 0.082 for all plants | 0.607 | 0.635 |
 
-The mean is the unweighted average of the ten variable scores below (surface air temperature, a forcing check, left out).
+The mean is the unweighted average of the ten variable scores below (surface air temperature, a forcing check, left out). All six were scored in one ILAMB comparison.
 
 ## Scores by variable
 
