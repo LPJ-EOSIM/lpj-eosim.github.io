@@ -82,6 +82,7 @@ nav:
       - "Benchmark runs at 7a1fa06 / fbc7d07: ILAMB": results/benchmark_ilamb.md
       - "Optimality-based vegetation (ceiling, stomata, grass phenology): ILAMB": results/optimality_ilamb.md
       - "Optimality-based vegetation, S3 with land use: ILAMB": results/optimality_ilamb_s3.md
+      - "Optimality-based vegetation vs TRENDY v14 models: ILAMB": results/optimality_ilamb_trendy.md
   - PROSAIL:
       - "Bryce's code (98892d37): global run vs MODIS": prosail/bryce_98892d37.md
   - Publications: publications.md

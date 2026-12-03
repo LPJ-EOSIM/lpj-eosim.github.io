@@ -1,0 +1,1667 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/3.16.5/math.min.js"></script>
+    <script>
+        function getQueryVariable(variable) {
+            var query = window.location.search.substring(1);
+            var vars = query.split("&");
+            for (var i=0;i<vars.length;i++) {
+                var pair = vars[i].split("=");
+                if(pair[0] == variable){return pair[1];}
+            }
+            return(false);
+        }
+    </script>
+    <script type='text/javascript'>
+        function pageLoad() {
+           pageLoadMeanState();
+           pageLoadRelationships();
+        }
+    </script>
+    <script type='text/javascript'>
+
+        function updateImagesAndHeadersMeanState(){
+            var rsel  = document.getElementById("MeanStateRegion");
+            var msel  = document.getElementById("MeanStateModel");
+            var rid   = rsel.selectedIndex;
+            var mid   = msel.selectedIndex;
+            var RNAME = rsel.options[rid].value;
+            var MNAME = msel.options[mid].value;
+            var CNAME = "LeafAreaIndex / AVH15C1 / 1981-2020";
+            var head  = "CNAME / RNAME / MNAME";
+            head      = head.replace("CNAME",CNAME).replace("RNAME",RNAME).replace("MNAME",MNAME);
+            $("#MeanStateHead").text(head);
+            
+          document.getElementById('timeint').src =  MNAME + '_' + RNAME + '_timeint.png'
+          document.getElementById('benchmark_timeint').src =  'Benchmark_' + RNAME + '_timeint.png'
+          document.getElementById('phase').src =  MNAME + '_' + RNAME + '_phase.png'
+          document.getElementById('benchmark_phase').src =  'Benchmark_' + RNAME + '_phase.png'
+          document.getElementById('shift').src =  MNAME + '_' + RNAME + '_shift.png'
+          document.getElementById('shiftscore').src =  MNAME + '_' + RNAME + '_shiftscore.png'
+          document.getElementById('bias').src =  MNAME + '_' + RNAME + '_bias.png'
+          document.getElementById('biasscore').src =  MNAME + '_' + RNAME + '_biasscore.png'
+          document.getElementById('rmse').src =  MNAME + '_' + RNAME + '_rmse.png'
+          document.getElementById('rmsescore').src =  MNAME + '_' + RNAME + '_rmsescore.png'
+          document.getElementById('spatial_variance').src =  RNAME + '_spatial_variance.png'
+          document.getElementById('legend_spatial_variance').src =  'legend_spatial_variance.png'
+          document.getElementById('cycle').src =  MNAME + '_' + RNAME + '_cycle.png'
+          document.getElementById('dtcycle').src =  MNAME + '_' + RNAME + '_dtcycle.png'
+          document.getElementById('spaceint').src =  MNAME + '_' + RNAME + '_spaceint.png'
+          document.getElementById('compcycle').src =  RNAME + '_compcycle.png'
+          document.getElementById('legend_compcycle').src =  'legend_compcycle.png'
+        }
+
+        function highlightRowMeanState(cell) {
+            var select = document.getElementById("MeanStateRegion");
+            for (var i = 0; i < select.length; i++){
+                var table = document.getElementById("MeanState_table_" + select.options[i].value);
+                var rows  = table.getElementsByTagName("tr");
+                for (var r = 2; r < rows.length; r++) {
+                    for (var c = 0; c < rows[r].cells.length-6; c++) {
+                        rows[r].cells[c].style.backgroundColor = "#ffffff";
+                    }
+                }
+                var r = cell.closest("tr").rowIndex;
+                document.getElementById("MeanStateModel").selectedIndex = r-1;
+                for (var c = 0; c < rows[r].cells.length-6; c++) {
+                    rows[r].cells[c].style.backgroundColor = "#c1c1c1";
+                }
+            }
+            updateImagesAndHeadersMeanState();
+        }
+
+        function paintScoreCellsMeanState(RNAME) {
+
+	    var PuOr = ['#b35806','#e08214','#fdb863','#fee0b6','#f7f7f7','#d8daeb','#b2abd2','#8073ac','#542788'];
+	    var GnRd = ['#b2182b','#d6604d','#f4a582','#fddbc7','#f7f7f7','#d9f0d3','#a6dba0','#5aae61','#1b7837'];
+	    var colors = GnRd;
+            var nc = colors.length;
+            var table  = document.getElementById("MeanState_table_" + RNAME);
+            var rows   = table.getElementsByTagName("tr");
+            for (var c = rows[0].cells.length-5; c < rows[0].cells.length; c++) {
+                var scores = [];
+                for (var r = 2; r < rows.length; r++) {
+                    val = rows[r].cells[c].innerHTML;
+                    if (val=="") {
+                      scores[r-2] = 0;
+                    }else{
+                      scores[r-2] = parseFloat(val);
+                    }
+                }
+                var mean = math.mean(scores);
+                var std  = math.max(0.02,math.std(scores));
+                for (var r = 2; r < rows.length; r++) {
+                    scores[r-2] = Math.min(+2,Math.max(-2,(scores[r-2]-mean)/std));
+                }
+                for (var r = 2; r < rows.length; r++) {
+		    var e  = scores[r-2];
+                    var ae = Math.abs(e);
+                    var clr;
+                    if(ae >= 0.25){
+                      clr = math.round(2*e+4);
+                    }else{
+		      clr = math.round(4*e+4);
+                    }
+                    clr = math.min(math.max(0,clr),8);
+                    rows[r].cells[c].style.backgroundColor = colors[clr];
+                }
+            }
+        }
+
+        function pageLoadMeanState() {
+            var select = document.getElementById("MeanStateRegion");
+            var region = getQueryVariable("region");
+            var model  = getQueryVariable("model");
+            if (region) {
+                for (var i = 0; i < select.length; i++){
+                    if (select.options[i].value == region) select.selectedIndex = i;
+                }
+            }
+            var table = document.getElementById("MeanState_table_" + select.options[select.selectedIndex].value);
+            var rows  = table.getElementsByTagName("tr");
+            if (model) {
+                for (var r = 0; r < rows.length; r++) {
+                    if(rows[r].cells[0].innerHTML==model) highlightRowMeanState(rows[r].cells[0]);
+                }
+            }else{
+                highlightRowMeanState(rows[2]);
+            }
+            for (var i = 0; i < select.length; i++){
+                paintScoreCellsMeanState(select.options[i].value);
+            }
+            changeRegionMeanState();
+        }
+
+        function changeRegionMeanState() {
+            var select = document.getElementById("MeanStateRegion");
+            for (var i = 0; i < select.length; i++){
+                RNAME = select.options[i].value;
+                if (i == select.selectedIndex) {
+                    document.getElementById("MeanState_table_" + RNAME).style.display = "table";
+                }else{
+                    document.getElementById("MeanState_table_" + RNAME).style.display = "none";
+                }
+            }
+            updateImagesAndHeadersMeanState();
+        }
+
+        function updateImagesAndHeadersRelationships(){
+            var rsel  = document.getElementById("RelationshipsRegion");
+            var msel  = document.getElementById("RelationshipsModel");
+            var rid   = rsel.selectedIndex;
+            var mid   = msel.selectedIndex;
+            var RNAME = rsel.options[rid].value;
+            var MNAME = msel.options[mid].value;
+            var CNAME = "LeafAreaIndex / AVH15C1 / 1981-2020";
+            var head  = "CNAME / RNAME / MNAME";
+            head      = head.replace("CNAME",CNAME).replace("RNAME",RNAME).replace("MNAME",MNAME);
+            $("#RelationshipsHead").text(head);
+            
+        }
+
+        function highlightRowRelationships(cell) {
+            var select = document.getElementById("RelationshipsRegion");
+            for (var i = 0; i < select.length; i++){
+                var table = document.getElementById("Relationships_table_" + select.options[i].value);
+                var rows  = table.getElementsByTagName("tr");
+                for (var r = 1; r < rows.length; r++) {
+                    for (var c = 0; c < rows[r].cells.length-2; c++) {
+                        rows[r].cells[c].style.backgroundColor = "#ffffff";
+                    }
+                }
+                var r = cell.closest("tr").rowIndex;
+                document.getElementById("RelationshipsModel").selectedIndex = r-1;
+                for (var c = 0; c < rows[r].cells.length-2; c++) {
+                    rows[r].cells[c].style.backgroundColor = "#c1c1c1";
+                }
+            }
+            updateImagesAndHeadersRelationships();
+        }
+
+        function paintScoreCellsRelationships(RNAME) {
+
+	    var PuOr = ['#b35806','#e08214','#fdb863','#fee0b6','#f7f7f7','#d8daeb','#b2abd2','#8073ac','#542788'];
+	    var GnRd = ['#b2182b','#d6604d','#f4a582','#fddbc7','#f7f7f7','#d9f0d3','#a6dba0','#5aae61','#1b7837'];
+	    var colors = GnRd;
+            var nc = colors.length;
+            var table  = document.getElementById("Relationships_table_" + RNAME);
+            var rows   = table.getElementsByTagName("tr");
+            for (var c = rows[0].cells.length-1; c < rows[0].cells.length; c++) {
+                var scores = [];
+                for (var r = 1; r < rows.length; r++) {
+                    val = rows[r].cells[c].innerHTML;
+                    if (val=="") {
+                      scores[r-1] = 0;
+                    }else{
+                      scores[r-1] = parseFloat(val);
+                    }
+                }
+                var mean = math.mean(scores);
+                var std  = math.max(0.02,math.std(scores));
+                for (var r = 1; r < rows.length; r++) {
+                    scores[r-1] = Math.min(+2,Math.max(-2,(scores[r-1]-mean)/std));
+                }
+                for (var r = 1; r < rows.length; r++) {
+		    var e  = scores[r-1];
+                    var ae = Math.abs(e);
+                    var clr;
+                    if(ae >= 0.25){
+                      clr = math.round(2*e+4);
+                    }else{
+		      clr = math.round(4*e+4);
+                    }
+                    clr = math.min(math.max(0,clr),8);
+                    rows[r].cells[c].style.backgroundColor = colors[clr];
+                }
+            }
+        }
+
+        function pageLoadRelationships() {
+            var select = document.getElementById("RelationshipsRegion");
+            var region = getQueryVariable("region");
+            var model  = getQueryVariable("model");
+            if (region) {
+                for (var i = 0; i < select.length; i++){
+                    if (select.options[i].value == region) select.selectedIndex = i;
+                }
+            }
+            var table = document.getElementById("Relationships_table_" + select.options[select.selectedIndex].value);
+            var rows  = table.getElementsByTagName("tr");
+            if (model) {
+                for (var r = 0; r < rows.length; r++) {
+                    if(rows[r].cells[0].innerHTML==model) highlightRowRelationships(rows[r].cells[0]);
+                }
+            }else{
+                highlightRowRelationships(rows[1]);
+            }
+            for (var i = 0; i < select.length; i++){
+                paintScoreCellsRelationships(select.options[i].value);
+            }
+            changeRegionRelationships();
+        }
+
+        function changeRegionRelationships() {
+            var select = document.getElementById("RelationshipsRegion");
+            for (var i = 0; i < select.length; i++){
+                RNAME = select.options[i].value;
+                if (i == select.selectedIndex) {
+                    document.getElementById("Relationships_table_" + RNAME).style.display = "table";
+                }else{
+                    document.getElementById("Relationships_table_" + RNAME).style.display = "none";
+                }
+            }
+            updateImagesAndHeadersRelationships();
+        }
+      function AllSelect() {
+        var header = "CNAME / RNAME / MNAME";
+        var CNAME  = "LeafAreaIndex / AVH15C1 / 1981-2020";
+        header     = header.replace("CNAME",CNAME);
+        var rid    = document.getElementById("AllModelsRegion").selectedIndex;
+        var RNAME  = document.getElementById("AllModelsRegion").options[rid].value;
+        var pid    = document.getElementById("AllModelsPlot").selectedIndex;
+        var PNAME  = document.getElementById("AllModelsPlot").options[pid].value;
+        header     = header.replace("RNAME",RNAME);
+        $("#AllModelsHead").text(header);
+        if(PNAME == "shift" || PNAME == "shiftscore" || PNAME == "bias" || PNAME == "biasscore" || PNAME == "rmse" || PNAME == "rmsescore" || PNAME == "cycle" || PNAME == "dtcycle" || PNAME == "spaceint"){
+          document.getElementById("Benchmark_div").style.display = 'none';
+        }else{
+          document.getElementById("Benchmark_div").style.display = 'inline';
+        }
+        if(PNAME == "cycle" || PNAME == "dtcycle" || PNAME == "spaceint"){
+          document.getElementById("Benchmark_legend").style.display = 'none';
+          document.getElementById("CABLE-POP_legend").style.display = 'none';
+          document.getElementById("CARDAMOM_legend").style.display = 'none';
+          document.getElementById("CLASSIC_legend").style.display = 'none';
+          document.getElementById("CLM_legend").style.display = 'none';
+          document.getElementById("CLM-FATES_legend").style.display = 'none';
+          document.getElementById("DLEM_legend").style.display = 'none';
+          document.getElementById("ED_legend").style.display = 'none';
+          document.getElementById("ELM_legend").style.display = 'none';
+          document.getElementById("ELM-FATES_legend").style.display = 'none';
+          document.getElementById("IBIS_legend").style.display = 'none';
+          document.getElementById("iMAPLE_legend").style.display = 'none';
+          document.getElementById("JSBACH_legend").style.display = 'none';
+          document.getElementById("JULES-ES_legend").style.display = 'none';
+          document.getElementById("LPJ-EOSIM_TRENDYv14_legend").style.display = 'none';
+          document.getElementById("LPJ-GUESS_legend").style.display = 'none';
+          document.getElementById("LPJmL_legend").style.display = 'none';
+          document.getElementById("LPX-Bern_legend").style.display = 'none';
+          document.getElementById("ORCHIDEE_legend").style.display = 'none';
+          document.getElementById("S2N_base_legend").style.display = 'none';
+          document.getElementById("S2N_combo_legend").style.display = 'none';
+          document.getElementById("S2N_combo_phi0082_legend").style.display = 'none';
+          document.getElementById("S3N_base_legend").style.display = 'none';
+          document.getElementById("S3N_combo_legend").style.display = 'none';
+          document.getElementById("S3N_combo_phi0082_legend").style.display = 'none';
+          document.getElementById("SDGVM_legend").style.display = 'none';
+          document.getElementById("TEM_legend").style.display = 'none';
+          document.getElementById("VISIT_legend").style.display = 'none';
+          document.getElementById("VISIT-UT_legend").style.display = 'none';
+        }else{
+          document.getElementById("Benchmark_legend").style.display = 'inline';
+          document.getElementById("CABLE-POP_legend").style.display = 'inline';
+          document.getElementById("CARDAMOM_legend").style.display = 'inline';
+          document.getElementById("CLASSIC_legend").style.display = 'inline';
+          document.getElementById("CLM_legend").style.display = 'inline';
+          document.getElementById("CLM-FATES_legend").style.display = 'inline';
+          document.getElementById("DLEM_legend").style.display = 'inline';
+          document.getElementById("ED_legend").style.display = 'inline';
+          document.getElementById("ELM_legend").style.display = 'inline';
+          document.getElementById("ELM-FATES_legend").style.display = 'inline';
+          document.getElementById("IBIS_legend").style.display = 'inline';
+          document.getElementById("iMAPLE_legend").style.display = 'inline';
+          document.getElementById("JSBACH_legend").style.display = 'inline';
+          document.getElementById("JULES-ES_legend").style.display = 'inline';
+          document.getElementById("LPJ-EOSIM_TRENDYv14_legend").style.display = 'inline';
+          document.getElementById("LPJ-GUESS_legend").style.display = 'inline';
+          document.getElementById("LPJmL_legend").style.display = 'inline';
+          document.getElementById("LPX-Bern_legend").style.display = 'inline';
+          document.getElementById("ORCHIDEE_legend").style.display = 'inline';
+          document.getElementById("S2N_base_legend").style.display = 'inline';
+          document.getElementById("S2N_combo_legend").style.display = 'inline';
+          document.getElementById("S2N_combo_phi0082_legend").style.display = 'inline';
+          document.getElementById("S3N_base_legend").style.display = 'inline';
+          document.getElementById("S3N_combo_legend").style.display = 'inline';
+          document.getElementById("S3N_combo_phi0082_legend").style.display = 'inline';
+          document.getElementById("SDGVM_legend").style.display = 'inline';
+          document.getElementById("TEM_legend").style.display = 'inline';
+          document.getElementById("VISIT_legend").style.display = 'inline';
+          document.getElementById("VISIT-UT_legend").style.display = 'inline';
+        }
+        document.getElementById('Benchmark').src = 'Benchmark_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('Benchmark_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('CABLE-POP').src = 'CABLE-POP_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('CABLE-POP_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('CARDAMOM').src = 'CARDAMOM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('CARDAMOM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('CLASSIC').src = 'CLASSIC_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('CLASSIC_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('CLM').src = 'CLM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('CLM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('CLM-FATES').src = 'CLM-FATES_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('CLM-FATES_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('DLEM').src = 'DLEM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('DLEM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('ED').src = 'ED_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('ED_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('ELM').src = 'ELM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('ELM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('ELM-FATES').src = 'ELM-FATES_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('ELM-FATES_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('IBIS').src = 'IBIS_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('IBIS_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('iMAPLE').src = 'iMAPLE_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('iMAPLE_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('JSBACH').src = 'JSBACH_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('JSBACH_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('JULES-ES').src = 'JULES-ES_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('JULES-ES_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('LPJ-EOSIM_TRENDYv14').src = 'LPJ-EOSIM_TRENDYv14_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('LPJ-EOSIM_TRENDYv14_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('LPJ-GUESS').src = 'LPJ-GUESS_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('LPJ-GUESS_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('LPJmL').src = 'LPJmL_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('LPJmL_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('LPX-Bern').src = 'LPX-Bern_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('LPX-Bern_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('ORCHIDEE').src = 'ORCHIDEE_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('ORCHIDEE_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S2N_base').src = 'S2N_base_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S2N_base_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S2N_combo').src = 'S2N_combo_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S2N_combo_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S2N_combo_phi0082').src = 'S2N_combo_phi0082_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S2N_combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S3N_base').src = 'S3N_base_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S3N_base_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S3N_combo').src = 'S3N_combo_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S3N_combo_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S3N_combo_phi0082').src = 'S3N_combo_phi0082_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S3N_combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('SDGVM').src = 'SDGVM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('SDGVM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('TEM').src = 'TEM_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('TEM_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('VISIT').src = 'VISIT_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('VISIT_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('VISIT-UT').src = 'VISIT-UT_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('VISIT-UT_legend').src = 'legend_' + PNAME + '.png';
+      }
+
+      $(document).on('pageshow', '[data-role="page"]', function(){
+        AllSelect()
+      });
+    </script>
+    <style type="text/css">
+      .container{
+        display:inline;
+      }
+      .break{
+        clear:left;
+      }
+      .child{
+        margin-bottom:10px;
+        display:inline-block;
+        padding:5px;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      table.table-header-rotated {
+          border-collapse: collapse;
+      }
+      td {
+          text-align: center;
+          padding: 10px 5px;
+          border: 1px solid #ccc;
+      }
+      th {
+          padding: 5px 10px;
+      }
+      th.rotate {
+          height: 280px;
+          white-space: nowrap;
+      }
+      th.rotate > div {
+          transform: translate(10px, 135px) rotate(-45deg);
+          width: 0px;
+      }
+      th.rotate > div > span {
+      }
+      th.row-header {
+          padding: 0px 10px;
+          text-align: right;
+      }
+      td.divider {
+          width: 0px;
+          border: 0px solid #ccc;
+          padding: 0px 0px
+      }
+    </style>
+  </head>
+  <body onload="pageLoad()">
+    <div data-role="page" id="MeanState">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1 id="MeanStateHead">Mean State</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href='#MeanState' class=ui-btn-active ui-state-persist>Mean State</a></li>
+            <li><a href='#Relationships'>Relationships</a></li>
+            <li><a href='#AllModels'>All Models</a></li>
+            <li><a href='#DataInformation'>Data Information</a></li>
+          </ul>
+        </div>
+      </div>
+      <select id="MeanStateRegion" onchange="changeRegionMeanState()">
+        <option value='global' selected="selected">Global - Land</option>
+      </select>
+      <div style="display:none">
+      <select id="MeanStateModel">
+        <option value='Benchmark'>Benchmark</option>
+        <option value='CABLE-POP' selected="selected">CABLE-POP</option>
+        <option value='CARDAMOM'>CARDAMOM</option>
+        <option value='CLASSIC'>CLASSIC</option>
+        <option value='CLM'>CLM</option>
+        <option value='CLM-FATES'>CLM-FATES</option>
+        <option value='DLEM'>DLEM</option>
+        <option value='ED'>ED</option>
+        <option value='ELM'>ELM</option>
+        <option value='ELM-FATES'>ELM-FATES</option>
+        <option value='IBIS'>IBIS</option>
+        <option value='iMAPLE'>iMAPLE</option>
+        <option value='JSBACH'>JSBACH</option>
+        <option value='JULES-ES'>JULES-ES</option>
+        <option value='LPJ-EOSIM_TRENDYv14'>LPJ-EOSIM_TRENDYv14</option>
+        <option value='LPJ-GUESS'>LPJ-GUESS</option>
+        <option value='LPJmL'>LPJmL</option>
+        <option value='LPX-Bern'>LPX-Bern</option>
+        <option value='ORCHIDEE'>ORCHIDEE</option>
+        <option value='S2N_base'>S2N_base</option>
+        <option value='S2N_combo'>S2N_combo</option>
+        <option value='S2N_combo_phi0082'>S2N_combo_phi0082</option>
+        <option value='S3N_base'>S3N_base</option>
+        <option value='S3N_combo'>S3N_combo</option>
+        <option value='S3N_combo_phi0082'>S3N_combo_phi0082</option>
+        <option value='SDGVM'>SDGVM</option>
+        <option value='TEM'>TEM</option>
+        <option value='VISIT'>VISIT</option>
+        <option value='VISIT-UT'>VISIT-UT</option>
+      </select>
+      </div>
+        <center>
+        <table class="table-header-rotated" id="MeanState_table_global">
+           <thead>
+             <tr>
+               <th></th>
+               <th class="rotate"><div><span>Download Data</span></div></th>
+               <th class="rotate"><div><span>Period Mean (original grids) [1]</span></div></th>
+               <th class="rotate"><div><span>Model Period Mean (intersection) [1]</span></div></th>
+               <th class="rotate"><div><span>Benchmark Period Mean (intersection) [1]</span></div></th>
+               <th class="rotate"><div><span>Model Period Mean (complement) [1]</span></div></th>
+               <th class="rotate"><div><span>Benchmark Period Mean (complement) [1]</span></div></th>
+               <th></th>
+               <th class="rotate"><div><span>Bias [1]</span></div></th>
+               <th class="rotate"><div><span>RMSE [1]</span></div></th>
+               <th class="rotate"><div><span>Phase Shift [months]</span></div></th>
+               <th></th>
+               <th class="rotate"><div><span>Bias Score [1]</span></div></th>
+               <th class="rotate"><div><span>RMSE Score [1]</span></div></th>
+               <th class="rotate"><div><span>Seasonal Cycle Score [1]</span></div></th>
+               <th class="rotate"><div><span>Spatial Distribution Score [1]</span></div></th>
+               <th class="rotate"><div><span>Overall Score [1]</span></div></th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <td class="row-header">Benchmark</td>
+               <td><a href="AVH15C1_Benchmark.nc" download>[-]</a></td>
+               <td>1.23</td>
+               <td></td>
+               <td></td>
+               <td></td>
+               <td></td>
+               <td class="divider"></td>
+               <td></td>
+               <td></td>
+               <td></td>
+               <td class="divider"></td>
+               <td></td>
+               <td></td>
+               <td></td>
+               <td></td>
+               <td></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">CABLE-POP</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_CABLE-POP.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.80</td>
+               <td onclick="highlightRowMeanState(this)">1.80</td>
+               <td onclick="highlightRowMeanState(this)">1.21</td>
+               <td onclick="highlightRowMeanState(this)">1.64</td>
+               <td onclick="highlightRowMeanState(this)">1.45</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.590</td>
+               <td onclick="highlightRowMeanState(this)">0.904</td>
+               <td onclick="highlightRowMeanState(this)">1.89</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.341</td>
+               <td onclick="highlightRowMeanState(this)">0.539</td>
+               <td onclick="highlightRowMeanState(this)">0.679</td>
+               <td onclick="highlightRowMeanState(this)">0.873</td>
+               <td onclick="highlightRowMeanState(this)">0.594</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">CARDAMOM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_CARDAMOM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.71</td>
+               <td onclick="highlightRowMeanState(this)">1.71</td>
+               <td onclick="highlightRowMeanState(this)">1.36</td>
+               <td onclick="highlightRowMeanState(this)">2.43</td>
+               <td onclick="highlightRowMeanState(this)">0.750</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.345</td>
+               <td onclick="highlightRowMeanState(this)">0.567</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.485</td>
+               <td onclick="highlightRowMeanState(this)">0.506</td>
+               <td onclick="highlightRowMeanState(this)">0.749</td>
+               <td onclick="highlightRowMeanState(this)">0.960</td>
+               <td onclick="highlightRowMeanState(this)">0.641</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">CLASSIC</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_CLASSIC.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.64</td>
+               <td onclick="highlightRowMeanState(this)">1.62</td>
+               <td onclick="highlightRowMeanState(this)">1.25</td>
+               <td onclick="highlightRowMeanState(this)">2.02</td>
+               <td onclick="highlightRowMeanState(this)">0.553</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.374</td>
+               <td onclick="highlightRowMeanState(this)">0.809</td>
+               <td onclick="highlightRowMeanState(this)">1.67</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.333</td>
+               <td onclick="highlightRowMeanState(this)">0.515</td>
+               <td onclick="highlightRowMeanState(this)">0.705</td>
+               <td onclick="highlightRowMeanState(this)">0.866</td>
+               <td onclick="highlightRowMeanState(this)">0.587</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">CLM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_CLM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.87</td>
+               <td onclick="highlightRowMeanState(this)">1.83</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">2.46</td>
+               <td onclick="highlightRowMeanState(this)">1.73</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.599</td>
+               <td onclick="highlightRowMeanState(this)">1.03</td>
+               <td onclick="highlightRowMeanState(this)">1.77</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.247</td>
+               <td onclick="highlightRowMeanState(this)">0.510</td>
+               <td onclick="highlightRowMeanState(this)">0.671</td>
+               <td onclick="highlightRowMeanState(this)">0.778</td>
+               <td onclick="highlightRowMeanState(this)">0.543</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">CLM-FATES</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_CLM-FATES.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.05</td>
+               <td onclick="highlightRowMeanState(this)">1.01</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)">1.33</td>
+               <td onclick="highlightRowMeanState(this)">2.01</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">-0.217</td>
+               <td onclick="highlightRowMeanState(this)">0.651</td>
+               <td onclick="highlightRowMeanState(this)">2.08</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.359</td>
+               <td onclick="highlightRowMeanState(this)">0.560</td>
+               <td onclick="highlightRowMeanState(this)">0.675</td>
+               <td onclick="highlightRowMeanState(this)">0.939</td>
+               <td onclick="highlightRowMeanState(this)">0.619</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">DLEM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_DLEM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.87</td>
+               <td onclick="highlightRowMeanState(this)">1.87</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.134</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.652</td>
+               <td onclick="highlightRowMeanState(this)">1.03</td>
+               <td onclick="highlightRowMeanState(this)">1.85</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.263</td>
+               <td onclick="highlightRowMeanState(this)">0.469</td>
+               <td onclick="highlightRowMeanState(this)">0.698</td>
+               <td onclick="highlightRowMeanState(this)">0.811</td>
+               <td onclick="highlightRowMeanState(this)">0.542</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">ED</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_ED.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.52</td>
+               <td onclick="highlightRowMeanState(this)">1.52</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.00621</td>
+               <td onclick="highlightRowMeanState(this)">1.37</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.302</td>
+               <td onclick="highlightRowMeanState(this)">0.998</td>
+               <td onclick="highlightRowMeanState(this)">2.73</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.322</td>
+               <td onclick="highlightRowMeanState(this)">0.463</td>
+               <td onclick="highlightRowMeanState(this)">0.562</td>
+               <td onclick="highlightRowMeanState(this)">0.791</td>
+               <td onclick="highlightRowMeanState(this)">0.520</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">ELM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_ELM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.79</td>
+               <td onclick="highlightRowMeanState(this)">1.75</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">2.27</td>
+               <td onclick="highlightRowMeanState(this)">1.60</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.525</td>
+               <td onclick="highlightRowMeanState(this)">0.958</td>
+               <td onclick="highlightRowMeanState(this)">1.99</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.358</td>
+               <td onclick="highlightRowMeanState(this)">0.494</td>
+               <td onclick="highlightRowMeanState(this)">0.647</td>
+               <td onclick="highlightRowMeanState(this)">0.790</td>
+               <td onclick="highlightRowMeanState(this)">0.557</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">ELM-FATES</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_ELM-FATES.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.98</td>
+               <td onclick="highlightRowMeanState(this)">1.92</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)">2.40</td>
+               <td onclick="highlightRowMeanState(this)">1.82</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.694</td>
+               <td onclick="highlightRowMeanState(this)">1.05</td>
+               <td onclick="highlightRowMeanState(this)">1.99</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.259</td>
+               <td onclick="highlightRowMeanState(this)">0.547</td>
+               <td onclick="highlightRowMeanState(this)">0.664</td>
+               <td onclick="highlightRowMeanState(this)">0.735</td>
+               <td onclick="highlightRowMeanState(this)">0.550</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">IBIS</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_IBIS.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">0.922</td>
+               <td onclick="highlightRowMeanState(this)">0.922</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">0.357</td>
+               <td onclick="highlightRowMeanState(this)">1.05</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">-0.321</td>
+               <td onclick="highlightRowMeanState(this)">0.623</td>
+               <td onclick="highlightRowMeanState(this)">1.55</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.353</td>
+               <td onclick="highlightRowMeanState(this)">0.562</td>
+               <td onclick="highlightRowMeanState(this)">0.718</td>
+               <td onclick="highlightRowMeanState(this)">0.934</td>
+               <td onclick="highlightRowMeanState(this)">0.626</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">iMAPLE</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_iMAPLE.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.28</td>
+               <td onclick="highlightRowMeanState(this)">1.38</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)">0.118</td>
+               <td onclick="highlightRowMeanState(this)"></td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.155</td>
+               <td onclick="highlightRowMeanState(this)">0.696</td>
+               <td onclick="highlightRowMeanState(this)">1.68</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.417</td>
+               <td onclick="highlightRowMeanState(this)">0.574</td>
+               <td onclick="highlightRowMeanState(this)">0.704</td>
+               <td onclick="highlightRowMeanState(this)">0.925</td>
+               <td onclick="highlightRowMeanState(this)">0.639</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">JSBACH</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_JSBACH.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.43</td>
+               <td onclick="highlightRowMeanState(this)">1.42</td>
+               <td onclick="highlightRowMeanState(this)">1.20</td>
+               <td onclick="highlightRowMeanState(this)">1.73</td>
+               <td onclick="highlightRowMeanState(this)">1.59</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.225</td>
+               <td onclick="highlightRowMeanState(this)">0.687</td>
+               <td onclick="highlightRowMeanState(this)">1.64</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.394</td>
+               <td onclick="highlightRowMeanState(this)">0.464</td>
+               <td onclick="highlightRowMeanState(this)">0.691</td>
+               <td onclick="highlightRowMeanState(this)">0.950</td>
+               <td onclick="highlightRowMeanState(this)">0.593</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">JULES-ES</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_JULES-ES.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.16</td>
+               <td onclick="highlightRowMeanState(this)">2.16</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.754</td>
+               <td onclick="highlightRowMeanState(this)">1.34</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.938</td>
+               <td onclick="highlightRowMeanState(this)">1.15</td>
+               <td onclick="highlightRowMeanState(this)">1.95</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.180</td>
+               <td onclick="highlightRowMeanState(this)">0.560</td>
+               <td onclick="highlightRowMeanState(this)">0.688</td>
+               <td onclick="highlightRowMeanState(this)">0.784</td>
+               <td onclick="highlightRowMeanState(this)">0.554</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">LPJ-EOSIM_TRENDYv14</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_LPJ-EOSIM_TRENDYv14.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">3.37</td>
+               <td onclick="highlightRowMeanState(this)">3.37</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.530</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">2.16</td>
+               <td onclick="highlightRowMeanState(this)">2.53</td>
+               <td onclick="highlightRowMeanState(this)">1.78</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.110</td>
+               <td onclick="highlightRowMeanState(this)">0.478</td>
+               <td onclick="highlightRowMeanState(this)">0.709</td>
+               <td onclick="highlightRowMeanState(this)">0.375</td>
+               <td onclick="highlightRowMeanState(this)">0.430</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">LPJ-GUESS</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_LPJ-GUESS.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.81</td>
+               <td onclick="highlightRowMeanState(this)">1.81</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">0.512</td>
+               <td onclick="highlightRowMeanState(this)">1.10</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.573</td>
+               <td onclick="highlightRowMeanState(this)">0.867</td>
+               <td onclick="highlightRowMeanState(this)">1.75</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.345</td>
+               <td onclick="highlightRowMeanState(this)">0.522</td>
+               <td onclick="highlightRowMeanState(this)">0.706</td>
+               <td onclick="highlightRowMeanState(this)">0.899</td>
+               <td onclick="highlightRowMeanState(this)">0.599</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">LPJmL</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_LPJmL.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">4.97</td>
+               <td onclick="highlightRowMeanState(this)">4.98</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)">4.03</td>
+               <td onclick="highlightRowMeanState(this)">1.68</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">3.75</td>
+               <td onclick="highlightRowMeanState(this)">3.95</td>
+               <td onclick="highlightRowMeanState(this)">1.54</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.0567</td>
+               <td onclick="highlightRowMeanState(this)">0.316</td>
+               <td onclick="highlightRowMeanState(this)">0.724</td>
+               <td onclick="highlightRowMeanState(this)">0.227</td>
+               <td onclick="highlightRowMeanState(this)">0.328</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">LPX-Bern</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_LPX-Bern.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">3.74</td>
+               <td onclick="highlightRowMeanState(this)">3.74</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">0.204</td>
+               <td onclick="highlightRowMeanState(this)">0.714</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">2.50</td>
+               <td onclick="highlightRowMeanState(this)">2.82</td>
+               <td onclick="highlightRowMeanState(this)">1.65</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.139</td>
+               <td onclick="highlightRowMeanState(this)">0.345</td>
+               <td onclick="highlightRowMeanState(this)">0.727</td>
+               <td onclick="highlightRowMeanState(this)">0.272</td>
+               <td onclick="highlightRowMeanState(this)">0.366</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">ORCHIDEE</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_ORCHIDEE.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.50</td>
+               <td onclick="highlightRowMeanState(this)">1.50</td>
+               <td onclick="highlightRowMeanState(this)">1.23</td>
+               <td onclick="highlightRowMeanState(this)">0.369</td>
+               <td onclick="highlightRowMeanState(this)">1.68</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.278</td>
+               <td onclick="highlightRowMeanState(this)">0.691</td>
+               <td onclick="highlightRowMeanState(this)">2.01</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.373</td>
+               <td onclick="highlightRowMeanState(this)">0.545</td>
+               <td onclick="highlightRowMeanState(this)">0.655</td>
+               <td onclick="highlightRowMeanState(this)">0.907</td>
+               <td onclick="highlightRowMeanState(this)">0.605</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S2N_base</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S2N_base.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.33</td>
+               <td onclick="highlightRowMeanState(this)">2.33</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.368</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.11</td>
+               <td onclick="highlightRowMeanState(this)">1.38</td>
+               <td onclick="highlightRowMeanState(this)">2.22</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.230</td>
+               <td onclick="highlightRowMeanState(this)">0.526</td>
+               <td onclick="highlightRowMeanState(this)">0.634</td>
+               <td onclick="highlightRowMeanState(this)">0.784</td>
+               <td onclick="highlightRowMeanState(this)">0.540</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S2N_combo</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S2N_combo.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.17</td>
+               <td onclick="highlightRowMeanState(this)">2.17</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.335</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.953</td>
+               <td onclick="highlightRowMeanState(this)">1.21</td>
+               <td onclick="highlightRowMeanState(this)">1.60</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.188</td>
+               <td onclick="highlightRowMeanState(this)">0.567</td>
+               <td onclick="highlightRowMeanState(this)">0.714</td>
+               <td onclick="highlightRowMeanState(this)">0.732</td>
+               <td onclick="highlightRowMeanState(this)">0.554</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S2N_combo_phi0082</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S2N_combo_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.49</td>
+               <td onclick="highlightRowMeanState(this)">2.49</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.342</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.27</td>
+               <td onclick="highlightRowMeanState(this)">1.52</td>
+               <td onclick="highlightRowMeanState(this)">1.61</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.128</td>
+               <td onclick="highlightRowMeanState(this)">0.555</td>
+               <td onclick="highlightRowMeanState(this)">0.712</td>
+               <td onclick="highlightRowMeanState(this)">0.616</td>
+               <td onclick="highlightRowMeanState(this)">0.513</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S3N_base</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S3N_base.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.53</td>
+               <td onclick="highlightRowMeanState(this)">2.53</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.367</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.31</td>
+               <td onclick="highlightRowMeanState(this)">1.62</td>
+               <td onclick="highlightRowMeanState(this)">2.36</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.212</td>
+               <td onclick="highlightRowMeanState(this)">0.432</td>
+               <td onclick="highlightRowMeanState(this)">0.610</td>
+               <td onclick="highlightRowMeanState(this)">0.691</td>
+               <td onclick="highlightRowMeanState(this)">0.475</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S3N_combo</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S3N_combo.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.94</td>
+               <td onclick="highlightRowMeanState(this)">1.95</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.333</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.726</td>
+               <td onclick="highlightRowMeanState(this)">1.00</td>
+               <td onclick="highlightRowMeanState(this)">1.64</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.233</td>
+               <td onclick="highlightRowMeanState(this)">0.574</td>
+               <td onclick="highlightRowMeanState(this)">0.705</td>
+               <td onclick="highlightRowMeanState(this)">0.796</td>
+               <td onclick="highlightRowMeanState(this)">0.576</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S3N_combo_phi0082</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_S3N_combo_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.20</td>
+               <td onclick="highlightRowMeanState(this)">2.20</td>
+               <td onclick="highlightRowMeanState(this)">1.22</td>
+               <td onclick="highlightRowMeanState(this)">0.339</td>
+               <td onclick="highlightRowMeanState(this)">1.41</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.980</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">1.65</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.165</td>
+               <td onclick="highlightRowMeanState(this)">0.565</td>
+               <td onclick="highlightRowMeanState(this)">0.704</td>
+               <td onclick="highlightRowMeanState(this)">0.691</td>
+               <td onclick="highlightRowMeanState(this)">0.538</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">SDGVM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_SDGVM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.73</td>
+               <td onclick="highlightRowMeanState(this)">2.75</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">1.95</td>
+               <td onclick="highlightRowMeanState(this)">1.01</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.51</td>
+               <td onclick="highlightRowMeanState(this)">1.77</td>
+               <td onclick="highlightRowMeanState(this)">1.85</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.211</td>
+               <td onclick="highlightRowMeanState(this)">0.341</td>
+               <td onclick="highlightRowMeanState(this)">0.674</td>
+               <td onclick="highlightRowMeanState(this)">0.740</td>
+               <td onclick="highlightRowMeanState(this)">0.461</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">TEM</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_TEM.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">0.952</td>
+               <td onclick="highlightRowMeanState(this)">0.952</td>
+               <td onclick="highlightRowMeanState(this)">1.25</td>
+               <td onclick="highlightRowMeanState(this)">1.16</td>
+               <td onclick="highlightRowMeanState(this)">0.660</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">-0.294</td>
+               <td onclick="highlightRowMeanState(this)">0.797</td>
+               <td onclick="highlightRowMeanState(this)">1.81</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.270</td>
+               <td onclick="highlightRowMeanState(this)">0.528</td>
+               <td onclick="highlightRowMeanState(this)">0.653</td>
+               <td onclick="highlightRowMeanState(this)">0.897</td>
+               <td onclick="highlightRowMeanState(this)">0.575</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">VISIT</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_VISIT.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">3.91</td>
+               <td onclick="highlightRowMeanState(this)">3.91</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">7.28</td>
+               <td onclick="highlightRowMeanState(this)">1.15</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">2.68</td>
+               <td onclick="highlightRowMeanState(this)">2.89</td>
+               <td onclick="highlightRowMeanState(this)">2.16</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.0843</td>
+               <td onclick="highlightRowMeanState(this)">0.342</td>
+               <td onclick="highlightRowMeanState(this)">0.648</td>
+               <td onclick="highlightRowMeanState(this)">0.339</td>
+               <td onclick="highlightRowMeanState(this)">0.351</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">VISIT-UT</td>
+               <td onclick="highlightRowMeanState(this)"><a href="AVH15C1_VISIT-UT.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.43</td>
+               <td onclick="highlightRowMeanState(this)">2.43</td>
+               <td onclick="highlightRowMeanState(this)">1.24</td>
+               <td onclick="highlightRowMeanState(this)">3.85</td>
+               <td onclick="highlightRowMeanState(this)">1.15</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">1.19</td>
+               <td onclick="highlightRowMeanState(this)">1.54</td>
+               <td onclick="highlightRowMeanState(this)">2.18</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.233</td>
+               <td onclick="highlightRowMeanState(this)">0.445</td>
+               <td onclick="highlightRowMeanState(this)">0.635</td>
+               <td onclick="highlightRowMeanState(this)">0.689</td>
+               <td onclick="highlightRowMeanState(this)">0.490</td>
+             </tr>
+          </tbody>
+        </table>
+        </center>
+        <div data-role="collapsible" data-collapsed="false"><h1>Temporally integrated period mean</h1>
+        <div class="container" id="benchmark_timeint_div">
+          <div class="child">
+          <center>BENCHMARK&nbsp;MEAN</center>
+          <img src="" id="benchmark_timeint" alt="Data not available" ></img>
+          <center><img src="legend_timeint.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="timeint_div">
+          <div class="child">
+          <center>MODEL&nbsp;MEAN</center>
+          <img src="" id="timeint" alt="Data not available" ></img>
+          <center><img src="legend_timeint.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="bias_div">
+          <div class="child">
+          <center>BIAS</center>
+          <img src="" id="bias" alt="Data not available" ></img>
+          <center><img src="legend_bias.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="biasscore_div">
+          <div class="child">
+          <center>BIAS&nbsp;SCORE</center>
+          <img src="" id="biasscore" alt="Data not available" ></img>
+          <center><img src="legend_biasscore.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="rmse_div">
+          <div class="child">
+          <center>RMSE</center>
+          <img src="" id="rmse" alt="Data not available" ></img>
+          <center><img src="legend_rmse.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="rmsescore_div">
+          <div class="child">
+          <center>RMSE&nbsp;SCORE</center>
+          <img src="" id="rmsescore" alt="Data not available" ></img>
+          <center><img src="legend_rmsescore.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="benchmark_phase_div">
+          <div class="child">
+          <center>BENCHMARK&nbsp;MAX&nbsp;MONTH</center>
+          <img src="" id="benchmark_phase" alt="Data not available" ></img>
+          <center><img src="legend_phase.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="phase_div">
+          <div class="child">
+          <center>MODEL&nbsp;MAX&nbsp;MONTH</center>
+          <img src="" id="phase" alt="Data not available" ></img>
+          <center><img src="legend_phase.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="shift_div">
+          <div class="child">
+          <center>DIFFERENCE&nbsp;IN&nbsp;MAX&nbsp;MONTH</center>
+          <img src="" id="shift" alt="Data not available" ></img>
+          <center><img src="legend_shift.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="shiftscore_div">
+          <div class="child">
+          <center>SEASONAL&nbsp;CYCLE&nbsp;SCORE</center>
+          <img src="" id="shiftscore" alt="Data not available" ></img>
+          <center><img src="legend_shiftscore.png" id="leg"  alt="Data not available" ></img></center>
+          </div>
+        </div><br>
+        <div class="container" id="spatial_variance_div">
+          <div class="child">
+          <center>SPATIAL&nbsp;TAYLOR&nbsp;DIAGRAM</center>
+          <img src="" id="spatial_variance" alt="Data not available" ></img>
+          </div>
+        </div>
+        <div class="container" id="legend_spatial_variance_div">
+          <div class="child">
+          <center>MODEL&nbsp;COLORS</center>
+          <img src="" id="legend_spatial_variance" alt="Data not available" ></img>
+          </div>
+        </div>
+        </div>
+        <div data-role="collapsible" data-collapsed="false"><h1>Spatially integrated regional mean</h1>
+        <div class="container" id="legend_compcycle_div">
+          <div class="child">
+          <center>MODEL&nbsp;COLORS</center>
+          <img src="" id="legend_compcycle" alt="Data not available" ></img>
+          </div>
+        </div>
+        <div class="container" id="spaceint_div">
+          <div class="child">
+          <center>REGIONAL&nbsp;MEAN</center>
+          <img src="" id="spaceint" alt="Data not available" ></img>
+          </div>
+        </div>
+        <div class="container" id="cycle_div">
+          <div class="child">
+          <center>ANNUAL&nbsp;CYCLE</center>
+          <img src="" id="cycle" alt="Data not available" ></img>
+          </div>
+        </div>
+        <div class="container" id="dtcycle_div">
+          <div class="child">
+          <center>MONTHLY&nbsp;ANOMALY</center>
+          <img src="" id="dtcycle" alt="Data not available" ></img>
+          </div>
+        </div>
+        <div class="container" id="compcycle_div">
+          <div class="child">
+          <center>ANNUAL&nbsp;CYCLE</center>
+          <img src="" id="compcycle" alt="Data not available" ></img>
+          </div>
+        </div>
+        </div>
+    </div>
+    <div data-role="page" id="Relationships">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1 id="RelationshipsHead">Relationships</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href='#MeanState'>Mean State</a></li>
+            <li><a href='#Relationships' class=ui-btn-active ui-state-persist>Relationships</a></li>
+            <li><a href='#AllModels'>All Models</a></li>
+            <li><a href='#DataInformation'>Data Information</a></li>
+          </ul>
+        </div>
+      </div>
+      <select id="RelationshipsRegion" onchange="changeRegionRelationships()">
+        <option value='global' selected="selected">Global - Land</option>
+      </select>
+      <div style="display:none">
+      <select id="RelationshipsModel">
+        <option value='CABLE-POP'>CABLE-POP</option>
+        <option value='CARDAMOM' selected="selected">CARDAMOM</option>
+        <option value='CLASSIC'>CLASSIC</option>
+        <option value='CLM'>CLM</option>
+        <option value='CLM-FATES'>CLM-FATES</option>
+        <option value='DLEM'>DLEM</option>
+        <option value='ED'>ED</option>
+        <option value='ELM'>ELM</option>
+        <option value='ELM-FATES'>ELM-FATES</option>
+        <option value='IBIS'>IBIS</option>
+        <option value='iMAPLE'>iMAPLE</option>
+        <option value='JSBACH'>JSBACH</option>
+        <option value='JULES-ES'>JULES-ES</option>
+        <option value='LPJ-EOSIM_TRENDYv14'>LPJ-EOSIM_TRENDYv14</option>
+        <option value='LPJ-GUESS'>LPJ-GUESS</option>
+        <option value='LPJmL'>LPJmL</option>
+        <option value='LPX-Bern'>LPX-Bern</option>
+        <option value='ORCHIDEE'>ORCHIDEE</option>
+        <option value='S2N_base'>S2N_base</option>
+        <option value='S2N_combo'>S2N_combo</option>
+        <option value='S2N_combo_phi0082'>S2N_combo_phi0082</option>
+        <option value='S3N_base'>S3N_base</option>
+        <option value='S3N_combo'>S3N_combo</option>
+        <option value='S3N_combo_phi0082'>S3N_combo_phi0082</option>
+        <option value='SDGVM'>SDGVM</option>
+        <option value='TEM'>TEM</option>
+        <option value='VISIT'>VISIT</option>
+        <option value='VISIT-UT'>VISIT-UT</option>
+      </select>
+      </div>
+        <center>
+        <table class="table-header-rotated" id="Relationships_table_global">
+           <thead>
+             <tr>
+               <th></th>
+               <th class="rotate"><div><span>Download Data</span></div></th>
+               <th></th>
+               <th class="rotate"><div><span>Overall Score [1]</span></div></th>
+             </tr>
+           </thead>
+           <tbody>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">CABLE-POP</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_CABLE-POP.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">CARDAMOM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_CARDAMOM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">CLASSIC</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_CLASSIC.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">CLM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_CLM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">CLM-FATES</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_CLM-FATES.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">DLEM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_DLEM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">ED</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_ED.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">ELM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_ELM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">ELM-FATES</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_ELM-FATES.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">IBIS</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_IBIS.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">iMAPLE</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_iMAPLE.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">JSBACH</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_JSBACH.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">JULES-ES</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_JULES-ES.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">LPJ-EOSIM_TRENDYv14</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_LPJ-EOSIM_TRENDYv14.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">LPJ-GUESS</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_LPJ-GUESS.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">LPJmL</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_LPJmL.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">LPX-Bern</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_LPX-Bern.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">ORCHIDEE</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_ORCHIDEE.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S2N_base</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S2N_base.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S2N_combo</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S2N_combo.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S2N_combo_phi0082</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S2N_combo_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S3N_base</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S3N_base.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S3N_combo</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S3N_combo.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">S3N_combo_phi0082</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_S3N_combo_phi0082.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">SDGVM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_SDGVM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">TEM</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_TEM.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">VISIT</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_VISIT.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowRelationships(this)" class="row-header">VISIT-UT</td>
+               <td onclick="highlightRowRelationships(this)"><a href="AVH15C1_VISIT-UT.nc" download>[-]</a></td>
+               <td onclick="highlightRowRelationships(this)" class="divider"></td>
+               <td onclick="highlightRowRelationships(this)"></td>
+             </tr>
+          </tbody>
+        </table>
+        </center>
+    </div>
+    <div data-role="page" id="AllModels">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1 id="AllModelsHead">All Models</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href='#MeanState'>Mean State</a></li>
+            <li><a href='#Relationships'>Relationships</a></li>
+            <li><a href='#AllModels' class=ui-btn-active ui-state-persist>All Models</a></li>
+            <li><a href='#DataInformation'>Data Information</a></li>
+          </ul>
+        </div>
+      </div>
+      <select id="AllModelsRegion" onchange="AllSelect()">
+        <option value='global' selected="selected">Global - Land</option>
+      </select>
+      <select id="AllModelsPlot" onchange="AllSelect()">
+        <option value='timeint' selected="selected">Temporally integrated period mean</option>
+        <option value='phase'>Temporally integrated period mean max month</option>
+        <option value='shift'>Temporally integrated mean phase shift</option>
+        <option value='shiftscore'>Temporally integrated mean phase shift score</option>
+        <option value='bias'>Temporally integrated period mean bias</option>
+        <option value='biasscore'>Temporally integrated period mean bias score</option>
+        <option value='rmse'>Temporally integrated period mean rmse</option>
+        <option value='rmsescore'>Temporally integrated period mean rmse score</option>
+        <option value='cycle'>Spatially integrated regional mean cycle</option>
+        <option value='dtcycle'>Spatially integrated regional mean detrended cycle</option>
+        <option value='spaceint'>Spatially integrated regional mean</option>
+      </select>
+        <div class="container" id="Benchmark_div">
+          <div class="child">
+          <center>Benchmark</center>
+          <img src="" id="Benchmark" alt="Data not available" ></img>
+          <center><img src="legend_Benchmark.png" id="Benchmark_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="CABLE-POP_div">
+          <div class="child">
+          <center>CABLE-POP</center>
+          <img src="" id="CABLE-POP" alt="Data not available" ></img>
+          <center><img src="legend_CABLE-POP.png" id="CABLE-POP_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="CARDAMOM_div">
+          <div class="child">
+          <center>CARDAMOM</center>
+          <img src="" id="CARDAMOM" alt="Data not available" ></img>
+          <center><img src="legend_CARDAMOM.png" id="CARDAMOM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="CLASSIC_div">
+          <div class="child">
+          <center>CLASSIC</center>
+          <img src="" id="CLASSIC" alt="Data not available" ></img>
+          <center><img src="legend_CLASSIC.png" id="CLASSIC_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="CLM_div">
+          <div class="child">
+          <center>CLM</center>
+          <img src="" id="CLM" alt="Data not available" ></img>
+          <center><img src="legend_CLM.png" id="CLM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="CLM-FATES_div">
+          <div class="child">
+          <center>CLM-FATES</center>
+          <img src="" id="CLM-FATES" alt="Data not available" ></img>
+          <center><img src="legend_CLM-FATES.png" id="CLM-FATES_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="DLEM_div">
+          <div class="child">
+          <center>DLEM</center>
+          <img src="" id="DLEM" alt="Data not available" ></img>
+          <center><img src="legend_DLEM.png" id="DLEM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="ED_div">
+          <div class="child">
+          <center>ED</center>
+          <img src="" id="ED" alt="Data not available" ></img>
+          <center><img src="legend_ED.png" id="ED_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="ELM_div">
+          <div class="child">
+          <center>ELM</center>
+          <img src="" id="ELM" alt="Data not available" ></img>
+          <center><img src="legend_ELM.png" id="ELM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="ELM-FATES_div">
+          <div class="child">
+          <center>ELM-FATES</center>
+          <img src="" id="ELM-FATES" alt="Data not available" ></img>
+          <center><img src="legend_ELM-FATES.png" id="ELM-FATES_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="IBIS_div">
+          <div class="child">
+          <center>IBIS</center>
+          <img src="" id="IBIS" alt="Data not available" ></img>
+          <center><img src="legend_IBIS.png" id="IBIS_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="iMAPLE_div">
+          <div class="child">
+          <center>iMAPLE</center>
+          <img src="" id="iMAPLE" alt="Data not available" ></img>
+          <center><img src="legend_iMAPLE.png" id="iMAPLE_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="JSBACH_div">
+          <div class="child">
+          <center>JSBACH</center>
+          <img src="" id="JSBACH" alt="Data not available" ></img>
+          <center><img src="legend_JSBACH.png" id="JSBACH_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="JULES-ES_div">
+          <div class="child">
+          <center>JULES-ES</center>
+          <img src="" id="JULES-ES" alt="Data not available" ></img>
+          <center><img src="legend_JULES-ES.png" id="JULES-ES_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="LPJ-EOSIM_TRENDYv14_div">
+          <div class="child">
+          <center>LPJ-EOSIM_TRENDYv14</center>
+          <img src="" id="LPJ-EOSIM_TRENDYv14" alt="Data not available" ></img>
+          <center><img src="legend_LPJ-EOSIM_TRENDYv14.png" id="LPJ-EOSIM_TRENDYv14_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="LPJ-GUESS_div">
+          <div class="child">
+          <center>LPJ-GUESS</center>
+          <img src="" id="LPJ-GUESS" alt="Data not available" ></img>
+          <center><img src="legend_LPJ-GUESS.png" id="LPJ-GUESS_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="LPJmL_div">
+          <div class="child">
+          <center>LPJmL</center>
+          <img src="" id="LPJmL" alt="Data not available" ></img>
+          <center><img src="legend_LPJmL.png" id="LPJmL_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="LPX-Bern_div">
+          <div class="child">
+          <center>LPX-Bern</center>
+          <img src="" id="LPX-Bern" alt="Data not available" ></img>
+          <center><img src="legend_LPX-Bern.png" id="LPX-Bern_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="ORCHIDEE_div">
+          <div class="child">
+          <center>ORCHIDEE</center>
+          <img src="" id="ORCHIDEE" alt="Data not available" ></img>
+          <center><img src="legend_ORCHIDEE.png" id="ORCHIDEE_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S2N_base_div">
+          <div class="child">
+          <center>S2N_base</center>
+          <img src="" id="S2N_base" alt="Data not available" ></img>
+          <center><img src="legend_S2N_base.png" id="S2N_base_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S2N_combo_div">
+          <div class="child">
+          <center>S2N_combo</center>
+          <img src="" id="S2N_combo" alt="Data not available" ></img>
+          <center><img src="legend_S2N_combo.png" id="S2N_combo_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S2N_combo_phi0082_div">
+          <div class="child">
+          <center>S2N_combo_phi0082</center>
+          <img src="" id="S2N_combo_phi0082" alt="Data not available" ></img>
+          <center><img src="legend_S2N_combo_phi0082.png" id="S2N_combo_phi0082_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S3N_base_div">
+          <div class="child">
+          <center>S3N_base</center>
+          <img src="" id="S3N_base" alt="Data not available" ></img>
+          <center><img src="legend_S3N_base.png" id="S3N_base_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S3N_combo_div">
+          <div class="child">
+          <center>S3N_combo</center>
+          <img src="" id="S3N_combo" alt="Data not available" ></img>
+          <center><img src="legend_S3N_combo.png" id="S3N_combo_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S3N_combo_phi0082_div">
+          <div class="child">
+          <center>S3N_combo_phi0082</center>
+          <img src="" id="S3N_combo_phi0082" alt="Data not available" ></img>
+          <center><img src="legend_S3N_combo_phi0082.png" id="S3N_combo_phi0082_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="SDGVM_div">
+          <div class="child">
+          <center>SDGVM</center>
+          <img src="" id="SDGVM" alt="Data not available" ></img>
+          <center><img src="legend_SDGVM.png" id="SDGVM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="TEM_div">
+          <div class="child">
+          <center>TEM</center>
+          <img src="" id="TEM" alt="Data not available" ></img>
+          <center><img src="legend_TEM.png" id="TEM_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="VISIT_div">
+          <div class="child">
+          <center>VISIT</center>
+          <img src="" id="VISIT" alt="Data not available" ></img>
+          <center><img src="legend_VISIT.png" id="VISIT_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="VISIT-UT_div">
+          <div class="child">
+          <center>VISIT-UT</center>
+          <img src="" id="VISIT-UT" alt="Data not available" ></img>
+          <center><img src="legend_VISIT-UT.png" id="VISIT-UT_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+    </div>
+    <div data-role="page" id="DataInformation">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1 id="DataInformationHead">Data Information</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href='#MeanState'>Mean State</a></li>
+            <li><a href='#Relationships'>Relationships</a></li>
+            <li><a href='#AllModels'>All Models</a></li>
+            <li><a href='#DataInformation' class=ui-btn-active ui-state-persist>Data Information</a></li>
+          </ul>
+        </div>
+      </div>
+      
+<p><dl><dt><b>&nbsp;&nbsp;Title:</dt></b><dd>NOAA Climate Data Record (CDR) of AVHRR Leaf Area Index (LAI) and Fraction of Absorbed Photosynthetically Active Radiation (FAPAR), AVH15C1</dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;Version:</dt></b><dd>5</dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;Institutions:</dt></b><dd>Goddard Space Flight Center (GSFC), NASA, USA</dd><dd>University of Maryland (UMD), USA</dd><dd>Climate Data Record (CDR), NOAA, USA</dd><dd>National Centers for Environmental Information (NCEI), NESDIS, NOAA, U.S. Department of Commerce</dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;Source:</dt></b><dd>This daily gridded Leaf Area Index (LAI) derived from the NOAA Climate Data Record (CDR) of Advanced Very High Resolution Radiometer (AVHRR) Surface Reflectance.</dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;History:</dt></b><dd>2019-08-23: downloaded source from <a href='https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C01559/html'>https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C01559/html</a></dd><dd>2019-09-12: converted to netCDF with <a href='https://github.com/mmu2019/Datasets/blob/master/read-lai-avh15c1.py'>https://github.com/mmu2019/Datasets/blob/master/read-lai-avh15c1.py</a></dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;References:</dt></b><dd>Vermote, Eric (2019), NOAA Climate Data Record (CDR) of AVHRR Leaf Area Index (LAI) and Fraction of Absorbed Photosynthetically Active Radiation (FAPAR) Version 5, <i>NOAA National Centers for Environmental Information</i>, <i></i>, , <a href='https://doi.org/10.7289/V5TT4P69'>doi:10.7289/V5TT4P69</a></dd><br><dd>Claverie, M., Matthews, J., Vermote, E., and Justice, C. (2016), A 30+ Year AVHRR LAI and FAPAR Climate Data Record: Algorithm Description and Validation, <i>Remote Sensing</i>, <i>8</i>, 263, <a href='https://doi.org/10.3390/rs8030263'>doi:10.3390/rs8030263</a></dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;Comments:</dt></b><dd>time_period: 1981-01 through 2019-12</dd><dd>original_temporal_resolution: daily</dd><dd>original_spatial_resolution: 0.05 degree</dd><dd>original_units: 1</dd><dd>final_temporal_resolution: monthly</dd><dd>final_spatial_resolution: 0.5 degree</dd><dd>final_units: 1</dd></dl></p><p><dl><dt><b>&nbsp;&nbsp;Convention:</dt></b><dd>CF-1.7</dd></dl></p>
+    </div>
+  </body>
+</html>
