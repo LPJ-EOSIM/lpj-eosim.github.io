@@ -176,8 +176,10 @@
           document.getElementById("S2N_combo_legend").style.display = 'none';
           document.getElementById("S2N_combo_phi0082_legend").style.display = 'none';
           document.getElementById("S3N_base_legend").style.display = 'none';
+          document.getElementById("S3N_base_resp_legend").style.display = 'none';
           document.getElementById("S3N_combo_legend").style.display = 'none';
           document.getElementById("S3N_combo_phi0082_legend").style.display = 'none';
+          document.getElementById("S3N_combo_resp_legend").style.display = 'none';
           document.getElementById("SDGVM_legend").style.display = 'none';
           document.getElementById("TEM_legend").style.display = 'none';
           document.getElementById("VISIT_legend").style.display = 'none';
@@ -206,8 +208,10 @@
           document.getElementById("S2N_combo_legend").style.display = 'inline';
           document.getElementById("S2N_combo_phi0082_legend").style.display = 'inline';
           document.getElementById("S3N_base_legend").style.display = 'inline';
+          document.getElementById("S3N_base_resp_legend").style.display = 'inline';
           document.getElementById("S3N_combo_legend").style.display = 'inline';
           document.getElementById("S3N_combo_phi0082_legend").style.display = 'inline';
+          document.getElementById("S3N_combo_resp_legend").style.display = 'inline';
           document.getElementById("SDGVM_legend").style.display = 'inline';
           document.getElementById("TEM_legend").style.display = 'inline';
           document.getElementById("VISIT_legend").style.display = 'inline';
@@ -259,10 +263,14 @@
         document.getElementById('S2N_combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('S3N_base').src = 'S3N_base_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('S3N_base_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S3N_base_resp').src = 'S3N_base_resp_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S3N_base_resp_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('S3N_combo').src = 'S3N_combo_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('S3N_combo_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('S3N_combo_phi0082').src = 'S3N_combo_phi0082_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('S3N_combo_phi0082_legend').src = 'legend_' + PNAME + '.png';
+        document.getElementById('S3N_combo_resp').src = 'S3N_combo_resp_' + RNAME + '_' + PNAME + '.png';
+        document.getElementById('S3N_combo_resp_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('SDGVM').src = 'SDGVM_' + RNAME + '_' + PNAME + '.png';
         document.getElementById('SDGVM_legend').src = 'legend_' + PNAME + '.png';
         document.getElementById('TEM').src = 'TEM_' + RNAME + '_' + PNAME + '.png';
@@ -363,8 +371,10 @@
         <option value='S2N_combo'>S2N_combo</option>
         <option value='S2N_combo_phi0082'>S2N_combo_phi0082</option>
         <option value='S3N_base'>S3N_base</option>
+        <option value='S3N_base_resp'>S3N_base_resp</option>
         <option value='S3N_combo'>S3N_combo</option>
         <option value='S3N_combo_phi0082'>S3N_combo_phi0082</option>
+        <option value='S3N_combo_resp'>S3N_combo_resp</option>
         <option value='SDGVM'>SDGVM</option>
         <option value='TEM'>TEM</option>
         <option value='VISIT'>VISIT</option>
@@ -737,6 +747,21 @@
                <td onclick="highlightRowMeanState(this)">0.630</td>
              </tr>
              <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S3N_base_resp</td>
+               <td onclick="highlightRowMeanState(this)"><a href="HWSD_S3N_base_resp.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">2.09e+03</td>
+               <td onclick="highlightRowMeanState(this)">2.09e+03</td>
+               <td onclick="highlightRowMeanState(this)">1.23e+03</td>
+               <td onclick="highlightRowMeanState(this)">1.85</td>
+               <td onclick="highlightRowMeanState(this)">100.</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">6.43</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.476</td>
+               <td onclick="highlightRowMeanState(this)">0.732</td>
+               <td onclick="highlightRowMeanState(this)">0.604</td>
+             </tr>
+             <tr>
                <td onclick="highlightRowMeanState(this)" class="row-header">S3N_combo</td>
                <td onclick="highlightRowMeanState(this)"><a href="HWSD_S3N_combo.nc" download>[-]</a></td>
                <td onclick="highlightRowMeanState(this)">1.41e+03</td>
@@ -765,6 +790,21 @@
                <td onclick="highlightRowMeanState(this)">0.585</td>
                <td onclick="highlightRowMeanState(this)">0.863</td>
                <td onclick="highlightRowMeanState(this)">0.724</td>
+             </tr>
+             <tr>
+               <td onclick="highlightRowMeanState(this)" class="row-header">S3N_combo_resp</td>
+               <td onclick="highlightRowMeanState(this)"><a href="HWSD_S3N_combo_resp.nc" download>[-]</a></td>
+               <td onclick="highlightRowMeanState(this)">1.51e+03</td>
+               <td onclick="highlightRowMeanState(this)">1.51e+03</td>
+               <td onclick="highlightRowMeanState(this)">1.23e+03</td>
+               <td onclick="highlightRowMeanState(this)">2.50</td>
+               <td onclick="highlightRowMeanState(this)">108.</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">2.13</td>
+               <td onclick="highlightRowMeanState(this)" class="divider"></td>
+               <td onclick="highlightRowMeanState(this)">0.605</td>
+               <td onclick="highlightRowMeanState(this)">0.879</td>
+               <td onclick="highlightRowMeanState(this)">0.742</td>
              </tr>
              <tr>
                <td onclick="highlightRowMeanState(this)" class="row-header">SDGVM</td>
@@ -1060,6 +1100,13 @@
           <center><img src="legend_S3N_base.png" id="S3N_base_legend"  alt="Data not available" ></img></center>
           </div>
         </div>
+        <div class="container" id="S3N_base_resp_div">
+          <div class="child">
+          <center>S3N_base_resp</center>
+          <img src="" id="S3N_base_resp" alt="Data not available" ></img>
+          <center><img src="legend_S3N_base_resp.png" id="S3N_base_resp_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
         <div class="container" id="S3N_combo_div">
           <div class="child">
           <center>S3N_combo</center>
@@ -1072,6 +1119,13 @@
           <center>S3N_combo_phi0082</center>
           <img src="" id="S3N_combo_phi0082" alt="Data not available" ></img>
           <center><img src="legend_S3N_combo_phi0082.png" id="S3N_combo_phi0082_legend"  alt="Data not available" ></img></center>
+          </div>
+        </div>
+        <div class="container" id="S3N_combo_resp_div">
+          <div class="child">
+          <center>S3N_combo_resp</center>
+          <img src="" id="S3N_combo_resp" alt="Data not available" ></img>
+          <center><img src="legend_S3N_combo_resp.png" id="S3N_combo_resp_legend"  alt="Data not available" ></img></center>
           </div>
         </div>
         <div class="container" id="SDGVM_div">
