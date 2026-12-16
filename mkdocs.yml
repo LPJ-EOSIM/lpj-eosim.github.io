@@ -18,6 +18,7 @@ nav:
               - "Historical + overshoot: stocks & fluxes": overshoots/lpj_results/historical_overshoot.md
               - "ILAMB: hist vs fix-spitfire hist": overshoots/lpj_results/ilamb_hist.md
               - "ILAMB: multi-model historical": overshoots/lpj_results/ilamb_multimodel.md
+              - "ILAMB: multi-model historical, 17 models (Dec 2026)": overshoots/lpj_results/ilamb_multimodel_17.md
           - "Soil-C plateau recap": overshoots/soilc_plateau_recap.md
           - "Permafrost extent (and the fice_200 artefact)": overshoots/permafrost_extent.md
           - "Archive (older futures)": overshoots/archive.md

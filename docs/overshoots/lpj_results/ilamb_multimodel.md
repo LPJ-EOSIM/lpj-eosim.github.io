@@ -1,5 +1,7 @@
 # ILAMB: WIEMIP multi-model historical
 
+**Newer version:** [17 models, December 2026 uploads](ilamb_multimodel_17.md).
+
 [**Open the global ILAMB site →**](../../results/ilamb-wiemip-multimodel/index.html)
 · [**North of 28.75°N (incl. DVM-DOS-TEM) →**](../../results/ilamb-wiemip-multimodel-north28n/index.html)
 

@@ -1,0 +1,2547 @@
+[INFO][0][<module>] Linux hgcpu7-1 4.18.0-553.8.1.el8_10.x86_64 #1 SMP Tue Jul 2 17:10:26 UTC 2024 x86_64 x86_64
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB (2.7.3)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/numpy (2.4.6)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/matplotlib (3.10.9)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/netCDF4 (1.7.4)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/cf_units (3.3.1)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/sympy (1.14.0)
+[INFO][0][<module>] /mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/mpi4py (4.1.2)
+[INFO][0][<module>] 2026-12-16 18:47:34.986598
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][BEPS] Success
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][JULES] Success
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][JULES_noFire] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][BiomeE] Success
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][LPJ_EOSIM] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][CARDAMOM_JPL] Success
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][LPJ_GUESS] Success
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][CLM] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][CLM_FATES] Success
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][LPX_Bern] Success
+[INFO][1][confront][Biomass/Thurner][JSBACH] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][CoLM] Success
+[INFO][10][confront][SoilCarbon/NCSCDV22][BEPS] Success
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][BEPS] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][TEM] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][DLEM] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][BEPS] Success
+[INFO][3][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXNET2015][VISIT_UT] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][DVM_DOS_TEM] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][BEPS] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][EDv3] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][JSBACH] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[DEBUG][8][WorkConfront][EcosystemRespiration/FLUXNET2015][JULES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 514, in derivedVariable
+    mask += var.data.mask
+ValueError: operands could not be broadcast together with shapes (24,206) (288,206) (24,206) 
+
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][BiomeE] Success
+[DEBUG][8][WorkConfront][EcosystemRespiration/FLUXNET2015][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 514, in derivedVariable
+    mask += var.data.mask
+ValueError: operands could not be broadcast together with shapes (24,206) (288,206) (24,206) 
+
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][BiomeE] Success
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][LPJ_EOSIM] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][LPJ_GUESS] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][LPX_Bern] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][CARDAMOM_JPL] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][JULES] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][TEM] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][CARDAMOM_JPL] Success
+[INFO][8][AnalysisMeanStateSites][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSites][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXNET2015][VISIT_UT] Success
+[DEBUG][7][extractTimeSeries][LPJ_GUESS] Could not find [nbp] in the model results
+[DEBUG][7][WorkConfront][GlobalNetEcosystemCarbonBalance/Hoffman][LPJ_GUESS]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 98, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 65, in stageData
+    mod = m.extractTimeSeries(self.variable, alt_vars=self.alternate_vars)
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][CLM] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][JULES_noFire] Success
+[INFO][2][confront][Biomass/XuSaatchi][BiomeE] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][CLM] Success
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][LPJ_EOSIM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][CLM_FATES] Success
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][CARDAMOM_JPL] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][CLM_FATES] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][BiomeE] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][BEPS] Success
+[INFO][15][MakeComparable][Runoff/CLASS][JULES] Reference data was coarsened
+:  dt before: 30.416666666666668 dt after: 365.0
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][CoLM] Success
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][JSBACH] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][JSBACH] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][CoLM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][LPJ_GUESS] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[DEBUG][6][extractTimeSeries][DVM_DOS_TEM] Could not find [nbp] in the model results
+[DEBUG][6][WorkConfront][GlobalNetEcosystemCarbonBalance/GCP][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 98, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 65, in stageData
+    mod = m.extractTimeSeries(self.variable, alt_vars=self.alternate_vars)
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][coarsened_runoff] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[DEBUG][15][WorkConfront][Runoff/CLASS][JULES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 464, in confront
+    il.AnalysisMeanStateSpace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obs,
+        ^^^^
+    ...<12 lines>...
+        df_errs=self.df_errs,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ilamblib.py", line 2293, in AnalysisMeanStateSpace
+    ref_cycle = REF.annualCycle()
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Variable.py", line 804, in annualCycle
+    assert self.monthly
+           ^^^^^^^^^^^^
+AssertionError
+
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][CARDAMOM_JPL] Success
+[INFO][2][confront][Biomass/XuSaatchi][CLM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][DLEM] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][BEPS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][JSBACH] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][LPX_Bern] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][DLEM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][DVM_DOS_TEM] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][CLM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][15][MakeComparable][Runoff/CLASS][JULES_noFire] Reference data was coarsened
+:  dt before: 30.416666666666668 dt after: 365.0
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][CLM_FATES] Success
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][BEPS] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][DVM_DOS_TEM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][EDv3] Success
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][coarsened_runoff] Bias scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][BEPS] Success
+[DEBUG][15][WorkConfront][Runoff/CLASS][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 464, in confront
+    il.AnalysisMeanStateSpace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obs,
+        ^^^^
+    ...<12 lines>...
+        df_errs=self.df_errs,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ilamblib.py", line 2293, in AnalysisMeanStateSpace
+    ref_cycle = REF.annualCycle()
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Variable.py", line 804, in annualCycle
+    assert self.monthly
+           ^^^^^^^^^^^^
+AssertionError
+
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][TEM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][JSBACH] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][CoLM] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][EDv3] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/Thurner][VISIT_UT] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][BEPS] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][JSBACH] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][BEPS] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][BEPS]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][JULES] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][BiomeE] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][CLM_FATES] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][BEPS] Success
+[INFO][0][confront][Biomass/Saatchi][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][BiomeE] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[DEBUG][6][extractTimeSeries][LPJ_GUESS] Could not find [nbp] in the model results
+[DEBUG][6][WorkConfront][GlobalNetEcosystemCarbonBalance/GCP][LPJ_GUESS]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 98, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 65, in stageData
+    mod = m.extractTimeSeries(self.variable, alt_vars=self.alternate_vars)
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][DLEM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][JULES_noFire] Success
+[DEBUG][9][WorkConfront][EcosystemRespiration/FLUXCOM][JULES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 514, in derivedVariable
+    mask += var.data.mask
+ValueError: operands could not be broadcast together with shapes (34,144,192) (408,144,192) (34,144,192) 
+
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][JULES] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][CoLM] Success
+[DEBUG][9][WorkConfront][EcosystemRespiration/FLUXCOM][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 514, in derivedVariable
+    mask += var.data.mask
+ValueError: operands could not be broadcast together with shapes (34,144,192) (408,144,192) (34,144,192) 
+
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][LPJ_EOSIM] Success
+[DEBUG][7][extractTimeSeries][BiomeE] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][BiomeE]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][BiomeE] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][CARDAMOM_JPL] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][BiomeE] Success
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][LPJ_EOSIM] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][JULES_noFire] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][LPJ_GUESS] Success
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][BiomeE] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][CARDAMOM_JPL] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][CLM] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][DVM_DOS_TEM] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][LPX_Bern] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][LPJ_EOSIM] Success
+[DEBUG][7][extractTimeSeries][CARDAMOM_JPL] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][CARDAMOM_JPL]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][CLM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][CLM_FATES] Spatial data was clipped from the comparison:  before: [  1 192 288] after: [  1 149 288]
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][JULES] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][CARDAMOM_JPL] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][LPJ_GUESS] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][CLM_FATES] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][1][MakeComparable][Biomass/ESACCI][CoLM] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][10][confront][SoilCarbon/NCSCDV22][TEM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][BiomeE] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][DLEM] Success
+[INFO][2][confront][Biomass/XuSaatchi][EDv3] Success
+[INFO][10][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][10][confront][SoilCarbon/NCSCDV22][VISIT_UT] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][LPX_Bern] Success
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][LPJ_GUESS] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][CoLM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][DLEM] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][CLM] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][CLM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][JSBACH] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][JULES] Success
+[DEBUG][13][extractTimeSeries][JULES_noFire] Could not find [burntArea] in the model results
+[DEBUG][13][WorkConfront][BurnedArea/GFED4.1S][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][LPJ_EOSIM] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][TEM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][DLEM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][DVM_DOS_TEM] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][CARDAMOM_JPL] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][CARDAMOM_JPL] Success
+[DEBUG][7][extractTimeSeries][CLM_FATES] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][CLM_FATES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][LPX_Bern] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Saatchi][VISIT_UT] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][DVM_DOS_TEM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][JULES] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][BEPS] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][DVM_DOS_TEM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][EDv3] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][CLM] Success
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][JULES_noFire] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][JULES] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][BiomeE] Success
+[DEBUG][6][extractTimeSeries][DVM_DOS_TEM] Could not find [nbp] in the model results
+[DEBUG][6][WorkConfront][GlobalNetEcosystemCarbonBalance/Hoffman][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 98, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfNBP.py", line 65, in stageData
+    mod = m.extractTimeSeries(self.variable, alt_vars=self.alternate_vars)
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[DEBUG][7][extractTimeSeries][CoLM] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][CoLM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][CARDAMOM_JPL] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][EDv3] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][JSBACH] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][LPJ_EOSIM] Success
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][CLM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][EDv3] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][JSBACH] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][JSBACH_noDynVeg_noWetlands_noPermafrost] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][CARDAMOM_JPL] Success
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][BEPS] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][CLM] Success
+[INFO][13][confront][BurnedArea/GFED4.1S][LPJ_EOSIM] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][CLM_FATES] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][DLEM] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][LPJ_GUESS] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][JSBACH] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][JULES_noFire] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][CLM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][JULES] Spatial data was clipped from the comparison:  before: [  1 144 192] after: [  1 113 192]
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][LPJ_GUESS] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][CoLM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][JULES] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][JULES_noFire] Spatial data was clipped from the comparison:  before: [  1 144 192] after: [  1 113 192]
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][DLEM] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][JULES_noFire] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][LPJ_EOSIM] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][LPX_Bern] Success
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][DVM_DOS_TEM] Success
+[INFO][15][confront][Runoff/CLASS][TEM] Success
+[DEBUG][7][extractTimeSeries][DVM_DOS_TEM] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][LPJ_EOSIM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][LPJ_GUESS] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][JULES] Success
+[INFO][12][confront][Evapotranspiration/MOD16A2][CLM_FATES] Success
+[INFO][0][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][0][confront][Biomass/Thurner][EDv3] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][LPJ_GUESS] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][LPX_Bern] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][JULES_noFire] Success
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][LPX_Bern] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][LPX_Bern] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][ORCHIDEE_MICT_CALIPSO] Spatial data was clipped from the comparison:  before: [  1 180 360] after: [  1 141 360]
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][TEM] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][JULES_noFire] Success
+[DEBUG][7][extractTimeSeries][EDv3] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][EDv3]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][15][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][LPJ_GUESS] Success
+[INFO][15][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][15][confront][Runoff/CLASS][VISIT_UT] Success
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][TEM] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][BiomeE] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][CLM] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][confront][Biomass/XuSaatchi][VISIT_UT] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][BEPS] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][BiomeE] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][LPJ_EOSIM] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][CARDAMOM_JPL] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][CLM] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][CLM_FATES] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][CoLM] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][TEM] Success
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][DLEM] Success
+[INFO][1][MakeComparable][Biomass/ESACCI][VISIT_UT] Spatial data was clipped from the comparison:  before: [  1 360 720] after: [  1 281 720]
+[DEBUG][7][extractTimeSeries][JSBACH] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][JSBACH]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][DVM_DOS_TEM] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][CoLM] Success
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][EDv3] Success
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][LPJ_EOSIM] Success
+[DEBUG][12][extractTimeSeries][DLEM] Could not find [et,evapotrans] in the model results
+[DEBUG][12][WorkConfront][Evapotranspiration/MOD16A2][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][2][AnalysisMeanStateSites][gpp] Bias scored using Collier2018
+[INFO][2][AnalysisMeanStateSites][gpp] RMSE scored using Collier2018
+[INFO][2][confront][GrossPrimaryProductivity/FLUXNET2015][JSBACH] Success
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][CLM_FATES] Success
+[INFO][1][AnalysisMeanStateSpace][biomass] Bias scored using Collier2018
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][1][confront][Biomass/ESACCI][VISIT_UT] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][LPX_Bern] Success
+[DEBUG][13][extractTimeSeries][ORCHIDEE_MICT_CALIPSO] Could not find [burntArea] in the model results
+[DEBUG][13][WorkConfront][BurnedArea/GFED4.1S][ORCHIDEE_MICT_CALIPSO]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[DEBUG][13][extractTimeSeries][TEM] Could not find [burntArea] in the model results
+[DEBUG][7][extractTimeSeries][JSBACH_noDynVeg_noWetlands_noPermafrost] Could not find [SNOW] in the model results
+[DEBUG][13][WorkConfront][BurnedArea/GFED4.1S][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][JSBACH_noDynVeg_noWetlands_noPermafrost]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][CLM_FATES] Success
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][BEPS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][LPJ_EOSIM] Success
+[DEBUG][15][extractTimeSeries][BiomeE] Could not find [tas] in the model results
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][BiomeE]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[DEBUG][15][extractTimeSeries][CARDAMOM_JPL] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][CARDAMOM_JPL]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][LPJ_GUESS] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][JULES] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][JULES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][DVM_DOS_TEM] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][LPX_Bern] Success
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][CARDAMOM_JPL] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][JULES_noFire] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][TEM] Success
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][CoLM] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][LPJ_GUESS] Success
+[INFO][13][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][13][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][13][confront][BurnedArea/GFED4.1S][VISIT_UT] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][CoLM] Success
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][CLM] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][TEM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][EDv3] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][LPJ_GUESS] Success
+[DEBUG][7][extractTimeSeries][LPJ_EOSIM] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][LPJ_EOSIM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][CLM_FATES] Success
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][DLEM] Success
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][4][confront][GrossPrimaryProductivity/WECANN][VISIT_UT] Success
+[DEBUG][7][extractTimeSeries][LPJ_GUESS] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][LPJ_GUESS]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][EcosystemRespiration/FLUXCOM][VISIT_UT] Success
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][CLM] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][LPX_Bern] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][BEPS] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][JSBACH] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][BiomeE] Success
+[DEBUG][7][extractTimeSeries][LPX_Bern] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][LPX_Bern]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][DLEM] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][CARDAMOM_JPL] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][CLM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[DEBUG][7][extractTimeSeries][ORCHIDEE_MICT_CALIPSO] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][ORCHIDEE_MICT_CALIPSO]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][LPX_Bern] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][CLM_FATES] Success
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][CoLM] Success
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][BEPS] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][CoLM] Success
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][DVM_DOS_TEM] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][DLEM] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[DEBUG][7][extractTimeSeries][TEM] Could not find [tas,TSA] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 132, in confront
+    m.extractTimeSeries("tas", alt_vars=["TSA"], initial_time=t0, final_time=tf)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][DVM_DOS_TEM] Success
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][CLM_FATES] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][DVM_DOS_TEM] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][EDv3] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][ORCHIDEE_MICT_CALIPSO] Success
+[DEBUG][11][extractTimeSeries][TEM] Could not find [et,evapotrans] in the model results
+[DEBUG][11][WorkConfront][Evapotranspiration/GLEAMv3.3a][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][JSBACH] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][JULES] Success
+[DEBUG][7][extractTimeSeries][VISIT_UT] Could not find [SNOW] in the model results
+[DEBUG][7][WorkConfront][SoilCarbonExtended/Koven][VISIT_UT]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfSoilCarbon.py", line 137, in confront
+    m.extractTimeSeries("pr", initial_time=t0, final_time=tf, expression   = "RAIN+SNOW")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 409, in extractTimeSeries
+    v = self.derivedVariable(
+        variable,
+    ...<4 lines>...
+        final_time=final_time,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 495, in derivedVariable
+    Vs[arg] = self.extractTimeSeries(
+              ~~~~~~~~~~~~~~~~~~~~~~^
+        arg.name,
+        ^^^^^^^^^
+    ...<4 lines>...
+        final_time=final_time,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][8][AnalysisMeanStateSpace][reco] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][8][AnalysisMeanStateSpace][reco] RMSE scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][JULES_noFire] Success
+[INFO][8][confront][EcosystemRespiration/FLUXCOM][EDv3] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][BiomeE] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][LPJ_EOSIM] Success
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][LPJ_GUESS] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][CoLM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][DLEM] Success
+[DEBUG][15][extractTimeSeries][DLEM] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][JULES] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][EDv3] Success
+[INFO][9][confront][SoilCarbon/HWSD][LPX_Bern] Success
+[DEBUG][15][extractTimeSeries][DVM_DOS_TEM] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][CLM_FATES] Success
+[DEBUG][14][extractTimeSeries][DVM_DOS_TEM] Could not find [runoff,mrro] in the model results
+[DEBUG][14][WorkConfront][Runoff/LORA][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][ORCHIDEE_MICT_CALIPSO] Success
+[DEBUG][13][extractTimeSeries][DVM_DOS_TEM] Could not find [runoff,mrro] in the model results
+[DEBUG][13][WorkConfront][Runoff/Dai][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfRunoff.py", line 144, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ConfRunoff.py", line 56, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<2 lines>...
+        final_time=obs.time_bnds[-1, 1],
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][TEM] Success
+[INFO][9][AnalysisMeanStateSpace][cSoilAbove1m] Bias scored using Collier2018
+[INFO][9][confront][SoilCarbon/HWSD][VISIT_UT] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/GLEAMv3.3a][VISIT_UT] Success
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][CARDAMOM_JPL] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][JSBACH] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][EDv3] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][TEM] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][JULES_noFire] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][EDv3] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][BEPS] Success
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][CoLM] Success
+[DEBUG][10][extractTimeSeries][DLEM] Could not find [et,evapotrans] in the model results
+[DEBUG][10][WorkConfront][Evapotranspiration/GLEAMv3.3a][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][CLM] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][LPJ_EOSIM] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][BiomeE] Success
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][JSBACH] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/AVH15C1][VISIT_UT] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][confront][Runoff/LORA][JSBACH] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][LPJ_GUESS] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][CARDAMOM_JPL] Success
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][DVM_DOS_TEM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][BEPS] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][JULES] Success
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][CLM] Success
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][LPX_Bern] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][BiomeE] Success
+[INFO][4][confront][LeafAreaIndex/AVH15C1][CLM_FATES] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][EDv3] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][CARDAMOM_JPL] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][JULES_noFire] Success
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][ORCHIDEE_MICT_CALIPSO] Success
+[DEBUG][12][extractTimeSeries][TEM] Could not find [et,evapotrans] in the model results
+[DEBUG][12][WorkConfront][Evapotranspiration/MOD16A2][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][JULES] Success
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][CoLM] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[DEBUG][4][extractTimeSeries][DLEM] Could not find [lai] in the model results
+[DEBUG][4][WorkConfront][LeafAreaIndex/AVH15C1][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][CLM] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][CLM_FATES] Success
+[INFO][14][MakeComparable][Runoff/LORA][JULES] Reference data was coarsened
+:  dt before: 30.416666666666668 dt after: 365.0
+[INFO][12][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][10][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][12][confront][Evapotranspiration/MOD16A2][VISIT_UT] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][LPJ_EOSIM] Success
+[INFO][10][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][10][confront][Evapotranspiration/GLEAMv3.3a][JSBACH] Success
+[INFO][14][AnalysisMeanStateSpace][coarsened_runoff] Bias scored using Collier2018
+[DEBUG][14][WorkConfront][Runoff/LORA][JULES]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 464, in confront
+    il.AnalysisMeanStateSpace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obs,
+        ^^^^
+    ...<12 lines>...
+        df_errs=self.df_errs,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ilamblib.py", line 2293, in AnalysisMeanStateSpace
+    ref_cycle = REF.annualCycle()
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Variable.py", line 804, in annualCycle
+    assert self.monthly
+           ^^^^^^^^^^^^
+AssertionError
+
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][JULES_noFire] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][CoLM] Success
+[DEBUG][11][extractTimeSeries][DLEM] Could not find [et,evapotrans] in the model results
+[DEBUG][11][WorkConfront][Evapotranspiration/MODIS][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][DVM_DOS_TEM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][BEPS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][CLM_FATES] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][LPJ_GUESS] Success
+[INFO][14][MakeComparable][Runoff/LORA][JULES_noFire] Reference data was coarsened
+:  dt before: 30.416666666666668 dt after: 365.0
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][coarsened_runoff] Bias scored using Collier2018
+[DEBUG][14][WorkConfront][Runoff/LORA][JULES_noFire]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 464, in confront
+    il.AnalysisMeanStateSpace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obs,
+        ^^^^
+    ...<12 lines>...
+        df_errs=self.df_errs,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ilamblib.py", line 2293, in AnalysisMeanStateSpace
+    ref_cycle = REF.annualCycle()
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Variable.py", line 804, in annualCycle
+    assert self.monthly
+           ^^^^^^^^^^^^
+AssertionError
+
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][LPJ_EOSIM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[DEBUG][15][extractTimeSeries][LPJ_GUESS] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][LPJ_GUESS]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][CoLM] Success
+[DEBUG][5][extractTimeSeries][DLEM] Could not find [lai] in the model results
+[DEBUG][5][WorkConfront][LeafAreaIndex/MODIS][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][DVM_DOS_TEM] Success
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][BiomeE] Success
+[DEBUG][12][extractTimeSeries][CARDAMOM_JPL] Could not find [burntArea] in the model results
+[DEBUG][12][WorkConfront][BurnedArea/GFED4.1S][CARDAMOM_JPL]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][4][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][4][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][4][confront][LeafAreaIndex/AVH15C1][EDv3] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][LPX_Bern] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][DVM_DOS_TEM] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][LPX_Bern] Success
+[DEBUG][15][extractTimeSeries][ORCHIDEE_MICT_CALIPSO] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][ORCHIDEE_MICT_CALIPSO]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[DEBUG][15][extractTimeSeries][TEM] Could not find [tas] in the model results
+[DEBUG][15][WorkConfront][SurfaceAirTemperature/CRU4.02][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][EDv3] Success
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][CLM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][LPJ_EOSIM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][EDv3] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][JSBACH] Success
+[INFO][15][AnalysisMeanStateSpace][tas] Bias scored using Collier2018
+[INFO][15][AnalysisMeanStateSpace][tas] RMSE scored using Collier2018
+[INFO][15][confront][SurfaceAirTemperature/CRU4.02][VISIT_UT] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][JSBACH] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][CLM_FATES] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][TEM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][LPJ_GUESS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][CoLM] Success
+[DEBUG][12][extractTimeSeries][DLEM] Could not find [burntArea] in the model results
+[DEBUG][12][WorkConfront][BurnedArea/GFED4.1S][DLEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[DEBUG][12][extractTimeSeries][DVM_DOS_TEM] Could not find [burntArea] in the model results
+[DEBUG][12][WorkConfront][BurnedArea/GFED4.1S][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][JULES] Success
+[INFO][3][AnalysisMeanStateSpace][gpp] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][3][AnalysisMeanStateSpace][gpp] RMSE scored using Collier2018
+[INFO][3][confront][GrossPrimaryProductivity/FLUXCOM][VISIT_UT] Success
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][JULES] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][LPX_Bern] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] Bias scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][JULES_noFire] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][12][AnalysisMeanStateSpace][burntArea] RMSE scored using Collier2018
+[INFO][12][confront][BurnedArea/GFED4.1S][EDv3] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][JULES_noFire] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][LPJ_EOSIM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][LPJ_EOSIM] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][LPJ_GUESS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][LPX_Bern] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][LPJ_GUESS] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][TEM] Success
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][LPX_Bern] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][TEM] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][5][AnalysisMeanStateSpace][lai] Bias scored using Collier2018
+[DEBUG][11][extractTimeSeries][TEM] Could not find [et,evapotrans] in the model results
+[DEBUG][11][WorkConfront][Evapotranspiration/MODIS][TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][5][AnalysisMeanStateSpace][lai] RMSE scored using Collier2018
+[INFO][5][confront][LeafAreaIndex/MODIS][VISIT_UT] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/LORA][VISIT_UT] Success
+[INFO][11][AnalysisMeanStateSpace][et] Bias scored using Collier2018
+[INFO][11][AnalysisMeanStateSpace][et] RMSE scored using Collier2018
+[INFO][11][confront][Evapotranspiration/MODIS][VISIT_UT] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][BEPS] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][BiomeE] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][CARDAMOM_JPL] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][CLM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][CLM_FATES] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][CoLM] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][DLEM] Success
+[DEBUG][14][extractTimeSeries][DVM_DOS_TEM] Could not find [runoff,mrro] in the model results
+[DEBUG][14][WorkConfront][Runoff/CLASS][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 563, in WorkConfront
+    c.confront(m)
+    ~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 433, in confront
+    obs, mod = self.stageData(m)
+               ~~~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 371, in stageData
+    mod = m.extractTimeSeries(
+        self.variable,
+    ...<5 lines>...
+        lons=None if obs.spatial else obs.lon,
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/ModelResult.py", line 433, in extractTimeSeries
+    raise il.VarNotInModel()
+ILAMB.ilamblib.VarNotInModel: VarNotInModel
+
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][EDv3] Success
+[INFO][14][AnalysisMeanStateSpace][runoff] Bias scored using Collier2018
+[INFO][14][AnalysisMeanStateSpace][runoff] RMSE scored using Collier2018
+[INFO][14][confront][Runoff/CLASS][JSBACH] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][BEPS] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][BiomeE] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][CARDAMOM_JPL] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][CLM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][CLM_FATES] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][CoLM] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][BEPS] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][DLEM] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][BEPS] Success
+[INFO][1][modelPlots][Biomass/Thurner][JSBACH] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][EDv3] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][JSBACH] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][BiomeE] Success
+[INFO][1][modelPlots][Biomass/Thurner][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][JULES] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][JULES_noFire] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][CARDAMOM_JPL] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][LPJ_EOSIM] Success
+[INFO][1][modelPlots][Biomass/Thurner][JULES] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][BEPS] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][LPX_Bern] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][CLM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][BiomeE] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][TEM] Success
+[INFO][1][modelPlots][Biomass/Thurner][JULES_noFire] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/GCP][VISIT_UT] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][CLM_FATES] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][BEPS] Success
+[INFO][1][modelPlots][Biomass/Thurner][LPJ_EOSIM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][BiomeE] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][CoLM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][CARDAMOM_JPL] Success
+[INFO][1][modelPlots][Biomass/Thurner][LPJ_GUESS] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][JULES] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][CLM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][CLM_FATES] Success
+[INFO][1][modelPlots][Biomass/Thurner][LPX_Bern] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][CARDAMOM_JPL] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][DLEM] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][BiomeE] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][CoLM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][DLEM] Success
+[INFO][1][modelPlots][Biomass/Thurner][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][0][modelPlots][Biomass/Saatchi][BEPS] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][DVM_DOS_TEM] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][EDv3] Success
+[INFO][6][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][JSBACH] Success
+[INFO][1][modelPlots][Biomass/Thurner][TEM] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][EDv3] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][CLM] Success
+[INFO][1][modelPlots][Biomass/Thurner][VISIT_UT] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][JULES_noFire] Success
+[INFO][0][modelPlots][Biomass/Saatchi][BiomeE] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][JSBACH] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][CARDAMOM_JPL] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][JULES] Success
+[INFO][1][modelPlots][Biomass/ESACCI][BEPS] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][BEPS] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][JULES_noFire] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][LPJ_EOSIM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][BEPS] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][LPX_Bern] Success
+[INFO][0][modelPlots][Biomass/Saatchi][CARDAMOM_JPL] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][JULES] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][1][modelPlots][Biomass/ESACCI][BiomeE] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][TEM] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][CLM_FATES] Success
+[INFO][7][modelPlots][GlobalNetEcosystemCarbonBalance/Hoffman][VISIT_UT] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][JULES_noFire] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][LPJ_EOSIM] Success
+[INFO][0][modelPlots][Biomass/Saatchi][CLM] Success
+[INFO][1][modelPlots][Biomass/ESACCI][CARDAMOM_JPL] Success
+[INFO][14][modelPlots][Runoff/LORA][BEPS] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][JSBACH] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][CLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][JULES] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][BiomeE] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][LPJ_EOSIM] Success
+[INFO][1][modelPlots][Biomass/ESACCI][CLM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][BiomeE] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][LPJ_GUESS] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][CoLM] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][JSBACH] Success
+[INFO][1][modelPlots][Biomass/ESACCI][CLM_FATES] Success
+[INFO][0][modelPlots][Biomass/Saatchi][CLM_FATES] Success
+[INFO][15][modelPlots][Runoff/CLASS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][LPX_Bern] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][CARDAMOM_JPL] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][JULES_noFire] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][LPJ_GUESS] Success
+[INFO][1][modelPlots][Biomass/ESACCI][CoLM] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][JSBACH] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][CARDAMOM_JPL] Success
+[INFO][0][modelPlots][Biomass/Saatchi][CoLM] Success
+[INFO][1][modelPlots][Biomass/ESACCI][DLEM] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][TEM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][CLM] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][CLM_FATES] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][DLEM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][LPJ_EOSIM] Success
+[INFO][10][modelPlots][SoilCarbon/NCSCDV22][VISIT_UT] Success
+[INFO][0][modelPlots][Biomass/Saatchi][DLEM] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][14][modelPlots][Runoff/LORA][BiomeE] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][LPX_Bern] Success
+[INFO][1][modelPlots][Biomass/ESACCI][DVM_DOS_TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][CLM] Success
+[DEBUG][0][WorkPost][Biomass/Saatchi][DVM_DOS_TEM]
+Traceback (most recent call last):
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/bin/ilamb-run", line 618, in WorkPost
+    c.modelPlots(m)
+    ~~~~~~~~~~~~^^^
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Confrontation.py", line 952, in modelPlots
+    ax = var.plot(
+        None,
+    ...<3 lines>...
+        cmap=self.limits[pname]["cmap"],
+    )
+  File "/mnt/beegfs/hellgate/home/tc229954e/.conda/envs/ilamb/lib/python3.14/site-packages/ILAMB/Variable.py", line 1370, in plot
+    self.lon_bnds[lon_empty[0], 0],
+                  ~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+
+[INFO][15][modelPlots][Runoff/CLASS][LPJ_EOSIM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][CLM_FATES] Success
+[INFO][1][modelPlots][Biomass/ESACCI][EDv3] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][LPJ_GUESS] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][DVM_DOS_TEM] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][0][modelPlots][Biomass/Saatchi][EDv3] Success
+[INFO][1][modelPlots][Biomass/ESACCI][JSBACH] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][CoLM] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][CLM_FATES] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][BEPS] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][CoLM] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][JULES] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][LPX_Bern] Success
+[INFO][0][modelPlots][Biomass/Saatchi][JSBACH] Success
+[INFO][1][modelPlots][Biomass/ESACCI][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][14][modelPlots][Runoff/LORA][CARDAMOM_JPL] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][LPJ_EOSIM] Success
+[INFO][0][modelPlots][Biomass/Saatchi][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][1][modelPlots][Biomass/ESACCI][JULES] Success
+[INFO][15][modelPlots][Runoff/CLASS][LPJ_GUESS] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][EDv3] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][CoLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][1][modelPlots][Biomass/ESACCI][JULES_noFire] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][DVM_DOS_TEM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][DLEM] Success
+[INFO][11][modelPlots][Evapotranspiration/GLEAMv3.3a][VISIT_UT] Success
+[INFO][0][modelPlots][Biomass/Saatchi][JULES] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][BiomeE] Success
+[INFO][1][modelPlots][Biomass/ESACCI][LPJ_EOSIM] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][LPJ_EOSIM] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][JULES] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][TEM] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][JSBACH] Success
+[INFO][0][modelPlots][Biomass/Saatchi][JULES_noFire] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][DLEM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][DVM_DOS_TEM] Success
+[INFO][1][modelPlots][Biomass/ESACCI][LPJ_GUESS] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][LPJ_GUESS] Success
+[INFO][15][modelPlots][Runoff/CLASS][LPX_Bern] Success
+[INFO][14][modelPlots][Runoff/LORA][CLM] Success
+[INFO][0][modelPlots][Biomass/Saatchi][LPJ_EOSIM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][BEPS] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][EDv3] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXNET2015][VISIT_UT] Success
+[INFO][1][modelPlots][Biomass/ESACCI][LPX_Bern] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][0][modelPlots][Biomass/Saatchi][LPJ_GUESS] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][CARDAMOM_JPL] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][DVM_DOS_TEM] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][LPJ_GUESS] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][EDv3] Success
+[INFO][1][modelPlots][Biomass/ESACCI][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][0][modelPlots][Biomass/Saatchi][LPX_Bern] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][JULES_noFire] Success
+[INFO][15][modelPlots][Runoff/CLASS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][1][modelPlots][Biomass/ESACCI][TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][EDv3] Success
+[INFO][0][modelPlots][Biomass/Saatchi][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][JSBACH] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][BiomeE] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][LPX_Bern] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][JULES] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][JSBACH] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][CLM] Success
+[INFO][0][modelPlots][Biomass/Saatchi][TEM] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][LPX_Bern] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][BEPS] Success
+[INFO][1][modelPlots][Biomass/ESACCI][VISIT_UT] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][14][modelPlots][Runoff/LORA][CLM_FATES] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][JSBACH] Success
+[INFO][0][modelPlots][Biomass/Saatchi][VISIT_UT] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][JULES_noFire] Success
+[INFO][0][modelPlots][Biomass/Thurner][BEPS] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][CARDAMOM_JPL] Success
+[INFO][15][modelPlots][Runoff/CLASS][TEM] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][JULES] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][LPJ_EOSIM] Success
+[INFO][0][modelPlots][Biomass/Thurner][BiomeE] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][13][modelPlots][BurnedArea/GFED4.1S][VISIT_UT] Success
+[INFO][0][modelPlots][Biomass/Thurner][CARDAMOM_JPL] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][CLM_FATES] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][JULES_noFire] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][LPJ_EOSIM] Success
+[INFO][0][modelPlots][Biomass/Thurner][CLM] Success
+[INFO][13][modelPlots][Runoff/Dai][BEPS] Success
+[INFO][15][modelPlots][Runoff/CLASS][VISIT_UT] Success
+[INFO][14][modelPlots][Runoff/LORA][CoLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][BiomeE] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][LPJ_EOSIM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][CLM] Success
+[INFO][0][modelPlots][Biomass/Thurner][CLM_FATES] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][JULES] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][LPJ_EOSIM] Success
+[INFO][0][modelPlots][Biomass/Thurner][CoLM] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][LPJ_GUESS] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][TEM] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][CoLM] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][BEPS] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][LPJ_GUESS] Success
+[INFO][0][modelPlots][Biomass/Thurner][DLEM] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][LPJ_GUESS] Success
+[INFO][0][modelPlots][Biomass/Thurner][DVM_DOS_TEM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][LPJ_GUESS] Success
+[INFO][0][modelPlots][Biomass/Thurner][EDv3] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][CLM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][LPX_Bern] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][JULES_noFire] Success
+[INFO][14][modelPlots][Runoff/LORA][DLEM] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][DVM_DOS_TEM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][CLM_FATES] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][LPX_Bern] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][CARDAMOM_JPL] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][LPX_Bern] Success
+[INFO][9][modelPlots][EcosystemRespiration/FLUXCOM][VISIT_UT] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][LPX_Bern] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][BEPS] Success
+[INFO][13][modelPlots][Runoff/Dai][BiomeE] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][CLM_FATES] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][LPJ_EOSIM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][BiomeE] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][CoLM] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][EDv3] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][TEM] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][TEM] Success
+[INFO][14][modelPlots][Runoff/LORA][EDv3] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][CARDAMOM_JPL] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][CLM] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][CoLM] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][TEM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][CLM] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][LPJ_GUESS] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][DVM_DOS_TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXNET2015][VISIT_UT] Success
+[INFO][2][modelPlots][Biomass/XuSaatchi][VISIT_UT] Success
+[INFO][10][modelPlots][Evapotranspiration/GLEAMv3.3a][JSBACH] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][CLM_FATES] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][EDv3] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][BEPS] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][TEM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][CoLM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][EDv3] Success
+[INFO][14][modelPlots][Runoff/LORA][JSBACH] Success
+[INFO][4][modelPlots][GrossPrimaryProductivity/WECANN][VISIT_UT] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][LPX_Bern] Success
+[INFO][13][modelPlots][Runoff/Dai][CARDAMOM_JPL] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][BEPS] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][DLEM] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][JSBACH] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][BiomeE] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][CLM_FATES] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][DVM_DOS_TEM] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][BEPS] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][JSBACH] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][EDv3] Success
+[INFO][5][modelPlots][LeafAreaIndex/AVH15C1][VISIT_UT] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][CARDAMOM_JPL] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][BiomeE] Success
+[INFO][14][modelPlots][Runoff/LORA][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][JSBACH] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][BiomeE] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][JULES] Success
+[INFO][12][modelPlots][Evapotranspiration/MOD16A2][VISIT_UT] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][CLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][CoLM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][CARDAMOM_JPL] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][JULES] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][CARDAMOM_JPL] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][BEPS] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][CLM_FATES] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][JULES_noFire] Success
+[INFO][13][modelPlots][Runoff/Dai][CLM] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][BEPS] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][JULES_noFire] Success
+[INFO][14][modelPlots][Runoff/LORA][LPJ_EOSIM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][JULES] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][LPJ_EOSIM] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][CLM] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][CoLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][DLEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][CLM] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][BiomeE] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][LPJ_EOSIM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][LPJ_GUESS] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][BiomeE] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][JULES_noFire] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][LPX_Bern] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][DLEM] Success
+[INFO][14][modelPlots][Runoff/LORA][LPJ_GUESS] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][LPX_Bern] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][CLM_FATES] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][CLM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][DVM_DOS_TEM] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][DVM_DOS_TEM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][LPJ_EOSIM] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][CLM_FATES] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][CARDAMOM_JPL] Success
+[INFO][15][modelPlots][SurfaceAirTemperature/CRU4.02][VISIT_UT] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][CoLM] Success
+[INFO][13][modelPlots][Runoff/Dai][CLM_FATES] Success
+[INFO][9][modelPlots][SoilCarbon/HWSD][VISIT_UT] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][EDv3] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][CLM_FATES] Success
+[INFO][14][modelPlots][Runoff/LORA][LPX_Bern] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][DVM_DOS_TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][CoLM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][LPJ_GUESS] Success
+[INFO][2][modelPlots][GrossPrimaryProductivity/FLUXNET2015][JSBACH] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][CLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][EDv3] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][CoLM] Success
+[INFO][4][modelPlots][LeafAreaIndex/AVH15C1][EDv3] Success
+[INFO][14][modelPlots][Runoff/LORA][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][LPX_Bern] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][DLEM] Success
+[INFO][12][modelPlots][BurnedArea/GFED4.1S][EDv3] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][JSBACH] Success
+[INFO][13][modelPlots][Runoff/Dai][CoLM] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][CLM_FATES] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][DVM_DOS_TEM] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][14][modelPlots][Runoff/LORA][TEM] Success
+[INFO][8][modelPlots][EcosystemRespiration/FLUXCOM][EDv3] Success
+[INFO][11][modelPlots][Evapotranspiration/MODIS][VISIT_UT] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][CoLM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][14][modelPlots][Runoff/LORA][VISIT_UT] Success
+[INFO][13][modelPlots][Runoff/Dai][DLEM] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][DVM_DOS_TEM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][JULES] Success
+[INFO][14][modelPlots][Runoff/CLASS][BEPS] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][EDv3] Success
+[INFO][14][modelPlots][Runoff/CLASS][BiomeE] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][JULES_noFire] Success
+[INFO][13][modelPlots][Runoff/Dai][EDv3] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][JSBACH] Success
+[INFO][14][modelPlots][Runoff/CLASS][CARDAMOM_JPL] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][LPJ_EOSIM] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][14][modelPlots][Runoff/CLASS][CLM] Success
+[INFO][13][modelPlots][Runoff/Dai][JSBACH] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][JULES] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][LPJ_GUESS] Success
+[INFO][14][modelPlots][Runoff/CLASS][CLM_FATES] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][LPX_Bern] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][JULES_noFire] Success
+[INFO][14][modelPlots][Runoff/CLASS][CoLM] Success
+[INFO][13][modelPlots][Runoff/Dai][JSBACH_noDynVeg_noWetlands_noPermafrost] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][LPJ_EOSIM] Success
+[INFO][14][modelPlots][Runoff/CLASS][DLEM] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][LPJ_GUESS] Success
+[INFO][14][modelPlots][Runoff/CLASS][EDv3] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][TEM] Success
+[INFO][13][modelPlots][Runoff/Dai][JULES] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][LPX_Bern] Success
+[INFO][14][modelPlots][Runoff/CLASS][JSBACH] Success
+[INFO][3][modelPlots][GrossPrimaryProductivity/FLUXCOM][VISIT_UT] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][13][modelPlots][Runoff/Dai][JULES_noFire] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][TEM] Success
+[INFO][5][modelPlots][LeafAreaIndex/MODIS][VISIT_UT] Success
+[INFO][13][modelPlots][Runoff/Dai][LPJ_EOSIM] Success
+[INFO][13][modelPlots][Runoff/Dai][LPJ_GUESS] Success
+[INFO][13][modelPlots][Runoff/Dai][LPX_Bern] Success
+[INFO][13][modelPlots][Runoff/Dai][ORCHIDEE_MICT_CALIPSO] Success
+[INFO][13][modelPlots][Runoff/Dai][TEM] Success
+[INFO][13][modelPlots][Runoff/Dai][VISIT_UT] Success
+[INFO][2][<module>][process time] 898.5 s
+[INFO][9][<module>][process time] 1396.5 s
+[INFO][6][<module>][process time] 468.1 s
+[INFO][3][<module>][process time] 2627.8 s
+[INFO][4][<module>][process time] 2152.9 s
+[INFO][0][<module>][process time] 671.9 s
+[INFO][15][<module>][process time] 2153.9 s
+[INFO][8][<module>][process time] 1365.7 s
+[INFO][7][<module>][process time] 143.3 s
+[INFO][13][<module>][process time] 2394.1 s
+[INFO][0][<module>][total time] 4092.6 s
+[INFO][12][<module>][process time] 2573.6 s
+[INFO][10][<module>][process time] 1853.2 s
+[INFO][1][<module>][process time] 780.6 s
+[INFO][14][<module>][process time] 3306.4 s
+[INFO][11][<module>][process time] 2972.2 s
+[INFO][0][<module>][process balance] 23.07
+[INFO][5][<module>][process time] 3035.5 s
+[INFO][0][<module>][parallel efficiency] 44%

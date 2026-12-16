@@ -25,3 +25,5 @@ This section is split into:
   scores for `LPJ-wie-hist` vs `LPJ-wiemip-fix-spitfire-hist`.
 - [**ILAMB: multi-model historical**](ilamb_multimodel.md) — LPJ-EOSIM vs
   every other WIEMIP model's historical run in ILAMB.
+- [**ILAMB: multi-model historical, 17 models**](ilamb_multimodel_17.md) — the
+  December 2026 update, with every model that has uploaded a historical run.
